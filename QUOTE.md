@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Just a spacing change. Please don't review the logic.
+> Updated .gitignore to ignore my emotional baggage.
 
-*Committed on 2021-04-05*
+*Committed on 2021-04-06*
