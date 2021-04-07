@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Updated .gitignore to ignore my emotional baggage.
+> Legacy code: If it ain't broke, touch it and regret it.
 
-*Committed on 2021-04-06*
+*Committed on 2021-04-07*
