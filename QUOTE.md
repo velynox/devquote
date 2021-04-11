@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Replaced tabs with spaces. The holy war continues.
+> Added a semicolon. JavaScript is happy again.
 
-*Committed on 2021-04-10*
+*Committed on 2021-04-11*
