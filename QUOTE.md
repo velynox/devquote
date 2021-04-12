@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Added a semicolon. JavaScript is happy again.
+> Deleted console.log. Production is safe for now.
 
-*Committed on 2021-04-11*
+*Committed on 2021-04-12*
