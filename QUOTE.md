@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The Döner break was productive. The code is not.
+> Wait, JavaScript has types? Not in my codebase.
 
-*Committed on 2021-04-17*
+*Committed on 2021-04-18*
