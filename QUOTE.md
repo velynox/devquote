@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Wait, JavaScript has types? Not in my codebase.
+> Promise pending. My career is pending.
 
-*Committed on 2021-04-18*
+*Committed on 2021-04-19*
