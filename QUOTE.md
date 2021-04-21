@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> CSS centering is easy. Said no one ever.
+> Flexbox solved it. All hail Flexbox.
 
-*Committed on 2021-04-20*
+*Committed on 2021-04-21*
