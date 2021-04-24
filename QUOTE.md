@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Updated PHP version. Site crashed. Back to 7.4.
+> Null coalescing operator saves lines. Sanity saved.
 
-*Committed on 2021-04-23*
+*Committed on 2021-04-24*
