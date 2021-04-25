@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Null coalescing operator saves lines. Sanity saved.
+> json_decode returns null. Check json_last_error().
 
-*Committed on 2021-04-24*
+*Committed on 2021-04-25*
