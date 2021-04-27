@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> CORS policy blocked. API unreachable. Typical.
+> REST is best. SOAP is a bubble.
 
-*Committed on 2021-04-26*
+*Committed on 2021-04-27*
