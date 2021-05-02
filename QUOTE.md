@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Docker container started. Now what?
+> docker-compose up. Port already in use. Anger rising.
 
-*Committed on 2021-05-01*
+*Committed on 2021-05-02*
