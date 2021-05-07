@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Hotfix deployed. Praying to the demo gods.
+> Client changed requirements. Again.
 
-*Committed on 2021-05-06*
+*Committed on 2021-05-07*
