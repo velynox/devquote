@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Helped a junior dev. Felt like a senior.
+> Junior fixed my bug. I am the junior now.
 
-*Committed on 2021-05-10*
+*Committed on 2021-05-11*
