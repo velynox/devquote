@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Junior fixed my bug. I am the junior now.
+> Code review: 'Looks good to me'. Danger words.
 
-*Committed on 2021-05-11*
+*Committed on 2021-05-12*
