@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Rubber duck debugging. The duck is confused.
+> Front-end vs Back-end: The eternal struggle.
 
-*Committed on 2021-05-13*
+*Committed on 2021-05-14*
