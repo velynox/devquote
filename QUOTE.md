@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Front-end vs Back-end: The eternal struggle.
+> Backend is just CRUD with extra steps.
 
-*Committed on 2021-05-14*
+*Committed on 2021-05-15*
