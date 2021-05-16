@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Backend is just CRUD with extra steps.
+> Webpack build time: Enough to brew coffee.
 
-*Committed on 2021-05-15*
+*Committed on 2021-05-16*
