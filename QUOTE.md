@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Refactored for PSR-12 compliance.
+> PHPStan level 5 achieved. Level 6 is a myth.
 
-*Committed on 2021-05-21*
+*Committed on 2021-05-22*
