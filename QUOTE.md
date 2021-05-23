@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> PHPStan level 5 achieved. Level 6 is a myth.
+> Eloquent ORM makes SQL look like English.
 
-*Committed on 2021-05-22*
+*Committed on 2021-05-23*
