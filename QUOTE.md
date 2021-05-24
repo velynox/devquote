@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Eloquent ORM makes SQL look like English.
+> N+1 problem? Just eager load it.
 
-*Committed on 2021-05-23*
+*Committed on 2021-05-24*
