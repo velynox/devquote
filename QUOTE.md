@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Middleware added for auth. Security by obscurity.
+> Exception handler catches all. Too broad? Probably.
 
-*Committed on 2021-05-25*
+*Committed on 2021-05-26*
