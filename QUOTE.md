@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Websocket connection dropped. Heartbeat missing.
+> CURL error 60. SSL certificate problem.
 
-*Committed on 2021-06-01*
+*Committed on 2021-06-02*
