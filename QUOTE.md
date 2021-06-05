@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Cookie not set. GDPR strikes back.
+> Timezones are the root of all evil.
 
-*Committed on 2021-06-04*
+*Committed on 2021-06-05*
