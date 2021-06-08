@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Code freeze in effect. Only hotfixes.
+> Technical debt acquired. Interest compounding.
 
-*Committed on 2021-06-07*
+*Committed on 2021-06-08*
