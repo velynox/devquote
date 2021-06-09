@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Technical debt acquired. Interest compounding.
+> Rewrite proposed. Management declined.
 
-*Committed on 2021-06-08*
+*Committed on 2021-06-09*
