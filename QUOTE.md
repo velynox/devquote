@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Rewrite proposed. Management declined.
+> Legacy system migration. 50% complete. Forever.
 
-*Committed on 2021-06-09*
+*Committed on 2021-06-10*
