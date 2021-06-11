@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Legacy system migration. 50% complete. Forever.
+> SOAP API integration from 2005. Pain.
 
-*Committed on 2021-06-10*
+*Committed on 2021-06-11*
