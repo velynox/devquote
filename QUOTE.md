@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Spam filter caught the mail. Check DKIM.
+> HTML email rendering in Outlook. Broken tables.
 
-*Committed on 2021-06-14*
+*Committed on 2021-06-15*
