@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> API rate limit hit. 429 Too Many Requests.
+> Idempotency key required. Safety first.
 
-*Committed on 2021-06-16*
+*Committed on 2021-06-17*
