@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Terminal color scheme optimized.
+> Zsh configured with Oh My Zsh.
 
-*Committed on 2021-06-26*
+*Committed on 2021-06-27*
