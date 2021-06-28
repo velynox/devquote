@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Zsh configured with Oh My Zsh.
+> Bash script written. Portability key.
 
-*Committed on 2021-06-27*
+*Committed on 2021-06-28*
