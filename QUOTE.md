@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Sudo used. Power unleashed.
+> Rm -rf used. Heart skipped a beat.
 
-*Committed on 2021-06-29*
+*Committed on 2021-06-30*
