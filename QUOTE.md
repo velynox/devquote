@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> CSRF token generated. Forms secure.
+> SQL prepared statements. Injection safe.
 
-*Committed on 2021-07-08*
+*Committed on 2021-07-09*
