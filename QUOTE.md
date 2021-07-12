@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> OAuth2 flow implemented. Social login.
+> JWT token generated. Stateless auth.
 
-*Committed on 2021-07-11*
+*Committed on 2021-07-12*
