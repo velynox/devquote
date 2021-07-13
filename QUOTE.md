@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> JWT token generated. Stateless auth.
+> GDPR compliance. Data privacy.
 
-*Committed on 2021-07-12*
+*Committed on 2021-07-13*
