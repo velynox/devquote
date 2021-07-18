@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Environment variable loaded. Secrets safe.
+> Dotenv file committed. Secrets exposed. Panic.
 
-*Committed on 2021-07-17*
+*Committed on 2021-07-18*
