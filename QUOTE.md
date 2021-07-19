@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Dotenv file committed. Secrets exposed. Panic.
+> API keys rotated. Damage control.
 
-*Committed on 2021-07-18*
+*Committed on 2021-07-19*
