@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Alert triggered. PagerDuty calling.
+> On-call rotation. Sleep deprivation.
 
-*Committed on 2021-07-21*
+*Committed on 2021-07-22*
