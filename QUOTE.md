@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> On-call rotation. Sleep deprivation.
+> Incident report filed. Post-mortem scheduled.
 
-*Committed on 2021-07-22*
+*Committed on 2021-07-23*
