@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Incident report filed. Post-mortem scheduled.
+> Blameless culture. Mistakes happen.
 
-*Committed on 2021-07-23*
+*Committed on 2021-07-24*
