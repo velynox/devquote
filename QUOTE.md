@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Meeting scheduled. Calendar invite sent.
+> Remote work life. Pajamas on.
 
-*Committed on 2021-07-25*
+*Committed on 2021-07-26*
