@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Screen sharing. IDE exposed.
+> Architecture reviewed. Monolith to Microservices.
 
-*Committed on 2021-07-28*
+*Committed on 2021-07-29*
