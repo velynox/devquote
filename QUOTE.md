@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Tech stack decided. PHP Backend, JS Front.
+> Framework upgrade. Symfony 6.
 
-*Committed on 2021-07-30*
+*Committed on 2021-07-31*
