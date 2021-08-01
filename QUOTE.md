@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Framework upgrade. Symfony 6.
+> Döner price increased. Inflation hits hard.
 
-*Committed on 2021-07-31*
+*Committed on 2021-08-01*
