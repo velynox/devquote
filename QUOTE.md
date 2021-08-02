@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Döner price increased. Inflation hits hard.
+> Berghain denied entry. Back to coding.
 
-*Committed on 2021-08-01*
+*Committed on 2021-08-02*
