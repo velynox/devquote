@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Club mate consumption critical.
+> Stereotype confirmed: IT guy in Berlin.
 
-*Committed on 2021-08-07*
+*Committed on 2021-08-08*
