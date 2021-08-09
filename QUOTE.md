@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Stereotype confirmed: IT guy in Berlin.
+> Room temperature: 30 degrees. Laptop overheating.
 
-*Committed on 2021-08-08*
+*Committed on 2021-08-09*
