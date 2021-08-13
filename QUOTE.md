@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Lunch break: Currywurst at the Imbiss.
+> Fixing bugs caused by copy-pasting from StackOverflow.
 
-*Committed on 2021-08-12*
+*Committed on 2021-08-13*
