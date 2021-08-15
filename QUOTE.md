@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Why is this variable called $tmp? Mystery.
+> The deadline is tomorrow. Sleep is optional.
 
-*Committed on 2021-08-14*
+*Committed on 2021-08-15*
