@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The deadline is tomorrow. Sleep is optional.
+> Refactoring the refactoring.
 
-*Committed on 2021-08-15*
+*Committed on 2021-08-16*
