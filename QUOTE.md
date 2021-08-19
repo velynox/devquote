@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> I swear I fixed this bug last week.
+> Recursive acronym: PHP Hypertext Processor.
 
-*Committed on 2021-08-18*
+*Committed on 2021-08-19*
