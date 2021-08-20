@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Recursive acronym: PHP Hypertext Processor.
+> JavaScript is the Assembly language of the web.
 
-*Committed on 2021-08-19*
+*Committed on 2021-08-20*
