@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> JavaScript is the Assembly language of the web.
+> TypeScript is just a linter on steroids.
 
-*Committed on 2021-08-20*
+*Committed on 2021-08-21*
