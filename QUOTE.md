@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> TypeScript is just a linter on steroids.
+> npm is not a package manager, it's a lifestyle.
 
-*Committed on 2021-08-21*
+*Committed on 2021-08-22*
