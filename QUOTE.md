@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> npm is not a package manager, it's a lifestyle.
+> Left-pad incident flashback.
 
-*Committed on 2021-08-22*
+*Committed on 2021-08-23*
