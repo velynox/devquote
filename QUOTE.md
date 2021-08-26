@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> I don't always test my code, but when I do, I do it in production.
+> A SQL query walks into a bar, walks up to two tables and asks... 'Can I join you?'
 
-*Committed on 2021-08-25*
+*Committed on 2021-08-26*
