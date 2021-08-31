@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Debugging: Removing the needles from the haystack.
+> It's not a bug, it's an undocumented feature.
 
-*Committed on 2021-08-30*
+*Committed on 2021-08-31*
