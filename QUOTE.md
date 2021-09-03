@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The best code is no code at all.
+> Copy-paste is the root of all evil.
 
-*Committed on 2021-09-02*
+*Committed on 2021-09-03*
