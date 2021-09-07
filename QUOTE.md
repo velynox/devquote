@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> In theory, there is no difference between theory and practice. In practice, there is.
+> The computer was born to solve problems that did not exist before.
 
-*Committed on 2021-09-06*
+*Committed on 2021-09-07*
