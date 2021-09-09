@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Hardware eventually fails. Software eventually works.
+> If debugging is the process of removing bugs, then programming must be the process of putting them in.
 
-*Committed on 2021-09-08*
+*Committed on 2021-09-09*
