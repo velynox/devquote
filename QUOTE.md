@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> It's hard enough to find an error in your code when you're looking for it; it's even harder when you've assumed your code is error-free.
+> One of the best programming skills you can have is knowing when to walk away for a while.
 
-*Committed on 2021-09-11*
+*Committed on 2021-09-12*
