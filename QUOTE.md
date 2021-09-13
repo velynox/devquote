@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> One of the best programming skills you can have is knowing when to walk away for a while.
+> Code is like humor. When you have to explain it, it’s bad.
 
-*Committed on 2021-09-12*
+*Committed on 2021-09-13*
