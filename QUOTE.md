@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Programs must be written for people to read, and only incidentally for machines to execute.
+> Any fool can write code that a computer can understand. Good programmers write code that humans can understand.
 
-*Committed on 2021-09-15*
+*Committed on 2021-09-16*
