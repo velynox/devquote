@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Experience is the name everyone gives to their mistakes.
+> In programming, the hard part isn't solving problems, but deciding what problems to solve.
 
-*Committed on 2021-09-17*
+*Committed on 2021-09-18*
