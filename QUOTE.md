@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> In programming, the hard part isn't solving problems, but deciding what problems to solve.
+> A primary cause of complexity is that software vendors uncritically adopt almost any feature that users want.
 
-*Committed on 2021-09-18*
+*Committed on 2021-09-19*
