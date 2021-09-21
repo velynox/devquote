@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Perfection is achieved not when there is nothing more to add, but rather when there is nothing more to take away.
+> Measuring programming progress by lines of code is like measuring aircraft building progress by weight.
 
-*Committed on 2021-09-20*
+*Committed on 2021-09-21*
