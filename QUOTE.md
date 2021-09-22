@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Measuring programming progress by lines of code is like measuring aircraft building progress by weight.
+> If you're good at something, never do it for free. Unless it's open source.
 
-*Committed on 2021-09-21*
+*Committed on 2021-09-22*
