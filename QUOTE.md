@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> If you're good at something, never do it for free. Unless it's open source.
+> The most disastrous thing that you can ever learn is your first programming language.
 
-*Committed on 2021-09-22*
+*Committed on 2021-09-23*
