@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Programming can be fun, so can cryptography; however they should not be combined.
+> Before software can be reusable it first has to be usable.
 
-*Committed on 2021-09-24*
+*Committed on 2021-09-25*
