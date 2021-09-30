@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Don't worry if it doesn't work right. If everything did, you'd be out of a job.
+> There is not now, nor has there ever been, nor will there ever be, any programming language in which it is the least bit difficult to write bad code.
 
-*Committed on 2021-09-29*
+*Committed on 2021-09-30*
