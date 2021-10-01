@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> There is not now, nor has there ever been, nor will there ever be, any programming language in which it is the least bit difficult to write bad code.
+> Computers are good at following instructions, but not at reading your mind.
 
-*Committed on 2021-09-30*
+*Committed on 2021-10-01*
