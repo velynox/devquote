@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Programming languages are like girlfriends: The new one is better because *you* are better.
+> Most software today is very much like an Egyptian pyramid with millions of bricks piled on top of each other, with no structural integrity, but just done by brute force and thousands of slaves.
 
-*Committed on 2021-10-03*
+*Committed on 2021-10-04*
