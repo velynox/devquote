@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> I think that it's extraordinarily important that we in computer science keep fun in computing.
+> UNIX is simple. It just takes a genius to understand its simplicity.
 
-*Committed on 2021-10-08*
+*Committed on 2021-10-09*
