@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> UNIX is simple. It just takes a genius to understand its simplicity.
+> Training the software engineering profession to assume that testing is someone else's job is one of the great flaws in our industry.
 
-*Committed on 2021-10-09*
+*Committed on 2021-10-10*
