@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> There are two ways to write error-free programs; only the third one works.
+> The question of whether computers can think is like the question of whether submarines can swim.
 
-*Committed on 2021-10-21*
+*Committed on 2021-10-22*
