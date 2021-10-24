@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The real danger is not that computers will begin to think like men, but that men will begin to think like computers.
+> The computer was born to solve problems that did not exist before.
 
-*Committed on 2021-10-23*
+*Committed on 2021-10-24*
