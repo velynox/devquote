@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Deleted the vendor folder again. Free space acquired.
+> Why is the array indexed by string? PHP logic.
 
-*Committed on 2021-10-25*
+*Committed on 2021-10-26*
