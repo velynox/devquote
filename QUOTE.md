@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Why is the array indexed by string? PHP logic.
+> Berlin winter is just a long dark hackathon.
 
-*Committed on 2021-10-26*
+*Committed on 2021-10-27*
