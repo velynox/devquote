@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Infinite loop detected. Time to force quit.
+> The API documentation is a lie.
 
-*Committed on 2021-10-31*
+*Committed on 2021-11-01*
