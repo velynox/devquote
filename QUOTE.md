@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Works on my machine. Ship the machine.
+> Friday deploy is a sin. Absolution not found.
 
-*Committed on 2021-11-02*
+*Committed on 2021-11-03*
