@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> React prop drilling. Deep bore.
+> Redux boilerplate. Too many pots.
 
-*Committed on 2021-11-09*
+*Committed on 2021-11-10*
