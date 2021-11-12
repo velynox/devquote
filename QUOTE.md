@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Context API slow. Snail mail.
+> GraphQL N+1. Graph theory failed.
 
-*Committed on 2021-11-11*
+*Committed on 2021-11-12*
