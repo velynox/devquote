@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Apollo cache update. Moon landing delayed.
+> REST vs GraphQL debate. Fight!
 
-*Committed on 2021-11-13*
+*Committed on 2021-11-14*
