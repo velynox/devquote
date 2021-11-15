@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> REST vs GraphQL debate. Fight!
+> OAuth refresh token. Expired patience.
 
-*Committed on 2021-11-14*
+*Committed on 2021-11-15*
