@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> JWT secret rotated. Confidentiality breached.
+> PHP 8.2 readonly classes. Immutable mistakes.
 
-*Committed on 2021-11-16*
+*Committed on 2021-11-17*
