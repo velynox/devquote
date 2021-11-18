@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> PHP 8.2 readonly classes. Immutable mistakes.
+> Symfony messenger consume. Message lost in transit.
 
-*Committed on 2021-11-17*
+*Committed on 2021-11-18*
