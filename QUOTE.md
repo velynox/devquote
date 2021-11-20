@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> RabbitMQ queue stuck. Bunny choked.
+> Redis persistence config. Memory fading.
 
-*Committed on 2021-11-19*
+*Committed on 2021-11-20*
