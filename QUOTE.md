@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Redis persistence config. Memory fading.
+> MySQL deadlock. Table lock tango.
 
-*Committed on 2021-11-20*
+*Committed on 2021-11-21*
