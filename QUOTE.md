@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> MySQL deadlock. Table lock tango.
+> Postgres JSONB query. Data obesity.
 
-*Committed on 2021-11-21*
+*Committed on 2021-11-22*
