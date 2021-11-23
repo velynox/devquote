@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Postgres JSONB query. Data obesity.
+> Migration rollback. Undo button stuck.
 
-*Committed on 2021-11-22*
+*Committed on 2021-11-23*
