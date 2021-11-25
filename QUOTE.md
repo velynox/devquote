@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Seeding fake data. Lying to the database.
+> Factory girl create. Mass production.
 
-*Committed on 2021-11-24*
+*Committed on 2021-11-25*
