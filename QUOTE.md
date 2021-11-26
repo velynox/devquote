@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Factory girl create. Mass production.
+> Faker library used. Identity theft.
 
-*Committed on 2021-11-25*
+*Committed on 2021-11-26*
