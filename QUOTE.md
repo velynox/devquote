@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> PHPUnit assert true. False hope.
+> Pest PHP testing. Exterminating bugs.
 
-*Committed on 2021-11-27*
+*Committed on 2021-11-28*
