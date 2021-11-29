@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Pest PHP testing. Exterminating bugs.
+> Dusk browser test. Twilight zone.
 
-*Committed on 2021-11-28*
+*Committed on 2021-11-29*
