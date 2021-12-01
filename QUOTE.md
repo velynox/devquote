@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Cypress e2e flaky. Slippery when wet.
+> Playwright setup. Drama queen.
 
-*Committed on 2021-11-30*
+*Committed on 2021-12-01*
