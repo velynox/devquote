@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Selenium driver crash. Road rage.
+> Browser stack timeout. Stack overflow.
 
-*Committed on 2021-12-02*
+*Committed on 2021-12-03*
