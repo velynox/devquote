@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Gitlab runner docker. Container ship stuck.
+> Bitbucket pipelines. Pipe dream.
 
-*Committed on 2021-12-06*
+*Committed on 2021-12-07*
