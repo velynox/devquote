@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Bitbucket pipelines. Pipe dream.
+> AWS lambda cold start. Frostbite.
 
-*Committed on 2021-12-07*
+*Committed on 2021-12-08*
