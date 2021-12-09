@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> AWS lambda cold start. Frostbite.
+> EC2 instance reboot. Restart the heart.
 
-*Committed on 2021-12-08*
+*Committed on 2021-12-09*
