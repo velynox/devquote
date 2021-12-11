@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> S3 lifecycle policy. Circle of life.
+> Cloudfront invalidation. Cache slap.
 
-*Committed on 2021-12-10*
+*Committed on 2021-12-11*
