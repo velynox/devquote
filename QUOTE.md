@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Cloudfront invalidation. Cache slap.
+> Route53 latency. 53 problems.
 
-*Committed on 2021-12-11*
+*Committed on 2021-12-12*
