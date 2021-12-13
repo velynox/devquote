@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Route53 latency. 53 problems.
+> Terraform state lock. Infrastructure jail.
 
-*Committed on 2021-12-12*
+*Committed on 2021-12-13*
