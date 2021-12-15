@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Helm chart values. Rough seas.
+> Kubernetes pod evicted. Homeless code.
 
-*Committed on 2021-12-14*
+*Committed on 2021-12-15*
