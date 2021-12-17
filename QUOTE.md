@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Docker build cache. Layer cake.
+> Kaniko build. No daemon allowed.
 
-*Committed on 2021-12-16*
+*Committed on 2021-12-17*
