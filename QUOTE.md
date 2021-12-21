@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Bamboo plan. Forest for the trees.
+> Jira sprint start. Running in circles.
 
-*Committed on 2021-12-20*
+*Committed on 2021-12-21*
