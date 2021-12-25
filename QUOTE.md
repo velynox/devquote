@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Confluence spaces. Empty void.
+> Slack threads. Tangent universe.
 
-*Committed on 2021-12-24*
+*Committed on 2021-12-25*
