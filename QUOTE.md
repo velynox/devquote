@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Meet recording. Forget-me-not.
+> Webex meeting. Web ex-haustion.
 
-*Committed on 2021-12-28*
+*Committed on 2021-12-29*
