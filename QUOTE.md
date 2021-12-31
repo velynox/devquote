@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Skype for business. Business failure.
+> Email footer. Legal trample.
 
-*Committed on 2021-12-30*
+*Committed on 2021-12-31*
