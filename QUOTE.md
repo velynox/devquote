@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Security training. Boredom breach.
+> Password change. Reset required.
 
-*Committed on 2022-01-02*
+*Committed on 2022-01-03*
