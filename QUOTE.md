@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Password change. Reset required.
+> 2FA reset. Double trouble.
 
-*Committed on 2022-01-03*
+*Committed on 2022-01-04*
