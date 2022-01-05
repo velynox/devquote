@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> 2FA reset. Double trouble.
+> VPN connected. Tunnel vision.
 
-*Committed on 2022-01-04*
+*Committed on 2022-01-05*
