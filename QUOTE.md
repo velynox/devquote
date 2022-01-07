@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Wifi dropped. Signal lost.
+> Ethernet cable. Wire tap.
 
-*Committed on 2022-01-06*
+*Committed on 2022-01-07*
