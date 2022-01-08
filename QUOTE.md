@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Ethernet cable. Wire tap.
+> Dongle life. Adapter purgatory.
 
-*Committed on 2022-01-07*
+*Committed on 2022-01-08*
