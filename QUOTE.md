@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> USB-C hub hot. Burning bridges.
+> HDMI adapter. Adapter anxiety.
 
-*Committed on 2022-01-09*
+*Committed on 2022-01-10*
