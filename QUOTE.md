@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Monitor flicker. Seizure warning.
+> Keyboard sticky. Crumbs of defeat.
 
-*Committed on 2022-01-11*
+*Committed on 2022-01-12*
