@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Keyboard sticky. Crumbs of defeat.
+> Mouse double click. Indecisive cursor.
 
-*Committed on 2022-01-12*
+*Committed on 2022-01-13*
