@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Mouse double click. Indecisive cursor.
+> Headphone pairing. Bluetooth blues.
 
-*Committed on 2022-01-13*
+*Committed on 2022-01-14*
