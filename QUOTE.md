@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Headphone pairing. Bluetooth blues.
+> Bluetooth interference. Static noise.
 
-*Committed on 2022-01-14*
+*Committed on 2022-01-15*
