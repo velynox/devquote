@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Bluetooth interference. Static noise.
+> Webcam cover. Privacy shield.
 
-*Committed on 2022-01-15*
+*Committed on 2022-01-16*
