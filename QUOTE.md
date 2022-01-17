@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Webcam cover. Privacy shield.
+> Mic muted. Silent treatment.
 
-*Committed on 2022-01-16*
+*Committed on 2022-01-17*
