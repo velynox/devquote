@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Mic muted. Silent treatment.
+> Background blur. Hiding the mess.
 
-*Committed on 2022-01-17*
+*Committed on 2022-01-18*
