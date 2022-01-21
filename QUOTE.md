@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Lighting bad. Shadow puppets.
+> Ring light. Halo effect.
 
-*Committed on 2022-01-20*
+*Committed on 2022-01-21*
