@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Ring light. Halo effect.
+> Desk clutter. Organized chaos.
 
-*Committed on 2022-01-21*
+*Committed on 2022-01-22*
