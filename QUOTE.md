@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Desk clutter. Organized chaos.
+> Cable management. Snake pit.
 
-*Committed on 2022-01-22*
+*Committed on 2022-01-23*
