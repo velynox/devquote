@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Coffee spill. Liquid error.
+> Water bottle. Hydration station.
 
-*Committed on 2022-01-25*
+*Committed on 2022-01-26*
