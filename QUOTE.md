@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Home office setup. Couch potato.
+> Ergonomic chair. Back saver.
 
-*Committed on 2022-01-29*
+*Committed on 2022-01-30*
