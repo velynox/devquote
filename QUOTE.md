@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Mechanical keyboard loud. Click clack.
+> Brown switches. Tactile silence.
 
-*Committed on 2022-02-03*
+*Committed on 2022-02-04*
