@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Brown switches. Tactile silence.
+> Blue switches. Clicky annoyance.
 
-*Committed on 2022-02-04*
+*Committed on 2022-02-05*
