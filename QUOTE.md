@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Blue switches. Clicky annoyance.
+> Red switches. Linear glide.
 
-*Committed on 2022-02-05*
+*Committed on 2022-02-06*
