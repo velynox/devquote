@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Quiet switches. Silence is golden.
+> RGB lighting. Gamer mode.
 
-*Committed on 2022-02-07*
+*Committed on 2022-02-08*
