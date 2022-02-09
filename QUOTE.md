@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> RGB lighting. Gamer mode.
+> PC building. Lego for adults.
 
-*Committed on 2022-02-08*
+*Committed on 2022-02-09*
