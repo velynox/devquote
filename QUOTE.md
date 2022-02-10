@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> PC building. Lego for adults.
+> GPU prices. Scalper heaven.
 
-*Committed on 2022-02-09*
+*Committed on 2022-02-10*
