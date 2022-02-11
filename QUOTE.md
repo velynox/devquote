@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> GPU prices. Scalper heaven.
+> RAM upgrade. Memory lane.
 
-*Committed on 2022-02-10*
+*Committed on 2022-02-11*
