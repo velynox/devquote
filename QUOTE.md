@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Power supply. Energy source.
+> Motherboard bios. Mother ship.
 
-*Committed on 2022-02-17*
+*Committed on 2022-02-18*
