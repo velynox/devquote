@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Overclocking. Speed limit ignored.
+> Benchmark score. Ego boost.
 
-*Committed on 2022-02-19*
+*Committed on 2022-02-20*
