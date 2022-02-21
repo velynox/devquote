@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Benchmark score. Ego boost.
+> Fps drop. Lag spike.
 
-*Committed on 2022-02-20*
+*Committed on 2022-02-21*
