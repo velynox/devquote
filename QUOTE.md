@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Lag spike. Rubber band.
+> Ping high. Satellite delay.
 
-*Committed on 2022-02-22*
+*Committed on 2022-02-23*
