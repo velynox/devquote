@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Ping high. Satellite delay.
+> Packet loss. Missing data.
 
-*Committed on 2022-02-23*
+*Committed on 2022-02-24*
