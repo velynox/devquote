@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Packet loss. Missing data.
+> Server restart. Reboot loop.
 
-*Committed on 2022-02-24*
+*Committed on 2022-02-25*
