@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Server restart. Reboot loop.
+> DDOS attack. Traffic jam.
 
-*Committed on 2022-02-25*
+*Committed on 2022-02-26*
