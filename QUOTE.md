@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Firewall rule. Burn bridge.
+> Port forwarding. Open door.
 
-*Committed on 2022-02-27*
+*Committed on 2022-02-28*
