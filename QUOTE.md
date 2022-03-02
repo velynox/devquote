@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> SSH tunnel. Secret passage.
+> Proxy config. Middle man.
 
-*Committed on 2022-03-01*
+*Committed on 2022-03-02*
