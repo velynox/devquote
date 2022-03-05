@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Terminal theme. Color coordination.
+> Shell script. Command line.
 
-*Committed on 2022-03-04*
+*Committed on 2022-03-05*
