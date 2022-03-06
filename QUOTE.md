@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Shell script. Command line.
+> Python script. Snake charmer.
 
-*Committed on 2022-03-05*
+*Committed on 2022-03-06*
