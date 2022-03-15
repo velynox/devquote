@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Notepad++. Windows necessity.
+> IDE theme. Dark side.
 
-*Committed on 2022-03-14*
+*Committed on 2022-03-15*
