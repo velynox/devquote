@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Sidebar hidden. Full screen.
+> Status bar. Progress report.
 
-*Committed on 2022-03-21*
+*Committed on 2022-03-22*
