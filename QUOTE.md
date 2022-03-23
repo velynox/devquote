@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Status bar. Progress report.
+> Terminal pane. Command center.
 
-*Committed on 2022-03-22*
+*Committed on 2022-03-23*
