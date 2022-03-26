@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Output log. Stdout stream.
+> Problems tab. Issue tracker.
 
-*Committed on 2022-03-25*
+*Committed on 2022-03-26*
