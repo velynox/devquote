@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> File history. Time travel.
+> Local history. Undo stack.
 
-*Committed on 2022-03-28*
+*Committed on 2022-03-29*
