@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Format on save. Lint cleaner.
+> Lint on save. Error check.
 
-*Committed on 2022-04-01*
+*Committed on 2022-04-02*
