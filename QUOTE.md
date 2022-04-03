@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Lint on save. Error check.
+> Test runner. Marathon.
 
-*Committed on 2022-04-02*
+*Committed on 2022-04-03*
