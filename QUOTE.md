@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Docker extension. Container ship.
+> Remote ssh. Teleportation.
 
-*Committed on 2022-04-05*
+*Committed on 2022-04-06*
