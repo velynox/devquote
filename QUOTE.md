@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Remote ssh. Teleportation.
+> WSL integration. Linux inside.
 
-*Committed on 2022-04-06*
+*Committed on 2022-04-07*
