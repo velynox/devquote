@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> WSL integration. Linux inside.
+> Windows defender. Virus vault.
 
-*Committed on 2022-04-07*
+*Committed on 2022-04-08*
