@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Windows defender. Virus vault.
+> MacOS update. Restart required.
 
-*Committed on 2022-04-08*
+*Committed on 2022-04-09*
