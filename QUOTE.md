@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Linux kernel. Core dump.
+> Ubuntu apt. Package get.
 
-*Committed on 2022-04-10*
+*Committed on 2022-04-11*
