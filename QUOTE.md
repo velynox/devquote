@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> CentOS end. Stream flow.
+> RedHat enterprise. Corporate hat.
 
-*Committed on 2022-04-13*
+*Committed on 2022-04-14*
