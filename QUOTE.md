@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Alpine docker. Lightweight.
+> Busybox shell. Minimalist.
 
-*Committed on 2022-04-15*
+*Committed on 2022-04-16*
