@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Busybox shell. Minimalist.
+> Systemd service. Init process.
 
-*Committed on 2022-04-16*
+*Committed on 2022-04-17*
