@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Systemd service. Init process.
+> Cron job run. Scheduled task.
 
-*Committed on 2022-04-17*
+*Committed on 2022-04-18*
