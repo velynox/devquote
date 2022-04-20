@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Log rotate. File cycle.
+> Journalctl follow. Log tail.
 
-*Committed on 2022-04-19*
+*Committed on 2022-04-20*
