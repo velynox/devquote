@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Top command. Process list.
+> Htop nicer. Pretty top.
 
-*Committed on 2022-04-22*
+*Committed on 2022-04-23*
