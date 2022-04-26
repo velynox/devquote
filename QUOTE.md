@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Pid file. Identity card.
+> Socket file. Communication port.
 
-*Committed on 2022-04-25*
+*Committed on 2022-04-26*
