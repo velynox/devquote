@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Socket file. Communication port.
+> Inode limit. File count.
 
-*Committed on 2022-04-26*
+*Committed on 2022-04-27*
