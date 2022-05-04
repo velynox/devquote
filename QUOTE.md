@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Cpu cores. Brain cells.
+> Thread count. Concurrency.
 
-*Committed on 2022-05-03*
+*Committed on 2022-05-04*
