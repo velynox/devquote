@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Process zombie. Undead code.
+> Orphan process. Parentless.
 
-*Committed on 2022-05-05*
+*Committed on 2022-05-06*
