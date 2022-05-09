@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Foreground job. Active worker.
+> Signal interrupt. Ctrl-C.
 
-*Committed on 2022-05-08*
+*Committed on 2022-05-09*
