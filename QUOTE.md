@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Debugger attached. Bug watcher.
+> Breakpoint hit. Pause button.
 
-*Committed on 2022-05-13*
+*Committed on 2022-05-14*
