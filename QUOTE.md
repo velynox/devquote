@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Breakpoint hit. Pause button.
+> Watch variable. Spy cam.
 
-*Committed on 2022-05-14*
+*Committed on 2022-05-15*
