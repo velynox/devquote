@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Step over. Skip detail.
+> Step into. Deep dive.
 
-*Committed on 2022-05-16*
+*Committed on 2022-05-17*
