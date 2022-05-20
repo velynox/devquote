@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Continue run. Resume play.
+> Program exited. End game.
 
-*Committed on 2022-05-19*
+*Committed on 2022-05-20*
