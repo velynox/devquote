@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Program exited. End game.
+> Return code 0. Success.
 
-*Committed on 2022-05-20*
+*Committed on 2022-05-21*
