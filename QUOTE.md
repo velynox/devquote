@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Exception thrown. Error ball.
+> Error caught. Glove save.
 
-*Committed on 2022-05-23*
+*Committed on 2022-05-24*
