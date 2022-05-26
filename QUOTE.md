@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Stack overflow. Memory breach.
+> Heap corruption. Pile of junk.
 
-*Committed on 2022-05-25*
+*Committed on 2022-05-26*
