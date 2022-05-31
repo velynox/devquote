@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Thread safety. Hazard suit.
+> Mutex lock. Key holder.
 
-*Committed on 2022-05-30*
+*Committed on 2022-05-31*
