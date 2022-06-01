@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Mutex lock. Key holder.
+> Semaphore wait. Flag down.
 
-*Committed on 2022-05-31*
+*Committed on 2022-06-01*
