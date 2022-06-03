@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Condition variable. Wait signal.
+> Atomic operation. Indivisible.
 
-*Committed on 2022-06-02*
+*Committed on 2022-06-03*
