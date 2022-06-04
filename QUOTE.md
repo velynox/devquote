@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Atomic operation. Indivisible.
+> Memory barrier. Fence gate.
 
-*Committed on 2022-06-03*
+*Committed on 2022-06-04*
