@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Cache coherence. Agreement.
+> False sharing. Resource steal.
 
-*Committed on 2022-06-05*
+*Committed on 2022-06-06*
