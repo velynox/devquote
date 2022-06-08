@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Branch prediction. Guesswork.
+> Vectorization. Array processing.
 
-*Committed on 2022-06-07*
+*Committed on 2022-06-08*
