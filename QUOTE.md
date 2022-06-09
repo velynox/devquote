@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Vectorization. Array processing.
+> Optimization flag. Speed boost.
 
-*Committed on 2022-06-08*
+*Committed on 2022-06-09*
