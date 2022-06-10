@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Optimization flag. Speed boost.
+> Linker error. Missing piece.
 
-*Committed on 2022-06-09*
+*Committed on 2022-06-10*
