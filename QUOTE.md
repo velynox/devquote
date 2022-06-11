@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Linker error. Missing piece.
+> Compiler warning. Heads up.
 
-*Committed on 2022-06-10*
+*Committed on 2022-06-11*
