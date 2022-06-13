@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Syntax valid. Grammar check.
+> Semantic error. Meaning lost.
 
-*Committed on 2022-06-12*
+*Committed on 2022-06-13*
