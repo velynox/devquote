@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Semantic error. Meaning lost.
+> Logic error. Brain fart.
 
-*Committed on 2022-06-13*
+*Committed on 2022-06-14*
