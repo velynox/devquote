@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Logic error. Brain fart.
+> Off by one. Fencepost.
 
-*Committed on 2022-06-14*
+*Committed on 2022-06-15*
