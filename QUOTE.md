@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Infinite loop. Endless cycle.
+> Recursion depth. Nested dolls.
 
-*Committed on 2022-06-17*
+*Committed on 2022-06-18*
