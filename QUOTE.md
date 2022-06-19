@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Recursion depth. Nested dolls.
+> Tail call. End recursion.
 
-*Committed on 2022-06-18*
+*Committed on 2022-06-19*
