@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Induction step. Recursive leap.
+> Algorithm complexity. Big O.
 
-*Committed on 2022-06-21*
+*Committed on 2022-06-22*
