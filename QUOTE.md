@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Algorithm complexity. Big O.
+> Big O notation. Order of magnitude.
 
-*Committed on 2022-06-22*
+*Committed on 2022-06-23*
