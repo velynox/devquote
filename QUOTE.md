@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Time complexity. CPU usage.
+> Data structure. Information container.
 
-*Committed on 2022-06-25*
+*Committed on 2022-06-26*
