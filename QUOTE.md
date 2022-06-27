@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Data structure. Information container.
+> Array list. Indexed sequence.
 
-*Committed on 2022-06-26*
+*Committed on 2022-06-27*
