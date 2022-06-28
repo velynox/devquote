@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Array list. Indexed sequence.
+> Linked list. Chain gang.
 
-*Committed on 2022-06-27*
+*Committed on 2022-06-28*
