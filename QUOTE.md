@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Hash map. Key value pair.
+> Tree set. Hierarchical set.
 
-*Committed on 2022-06-29*
+*Committed on 2022-06-30*
