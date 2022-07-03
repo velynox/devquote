@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Quick sort. Pivot sort.
+> Merge sort. Combine sort.
 
-*Committed on 2022-07-02*
+*Committed on 2022-07-03*
