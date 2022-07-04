@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Merge sort. Combine sort.
+> Graph traversal. Path finding.
 
-*Committed on 2022-07-03*
+*Committed on 2022-07-04*
