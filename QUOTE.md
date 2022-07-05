@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Graph traversal. Path finding.
+> BFS path. Shortest path.
 
-*Committed on 2022-07-04*
+*Committed on 2022-07-05*
