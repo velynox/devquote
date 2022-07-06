@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> BFS path. Shortest path.
+> DFS maze. Deep search.
 
-*Committed on 2022-07-05*
+*Committed on 2022-07-06*
