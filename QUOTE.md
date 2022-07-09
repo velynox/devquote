@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> A* search. Heuristic path.
+> Dynamic programming. Subproblems.
 
-*Committed on 2022-07-08*
+*Committed on 2022-07-09*
