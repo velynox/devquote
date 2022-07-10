@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Dynamic programming. Subproblems.
+> Memoization cache. Result store.
 
-*Committed on 2022-07-09*
+*Committed on 2022-07-10*
