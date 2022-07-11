@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Memoization cache. Result store.
+> Greedy choice. Local best.
 
-*Committed on 2022-07-10*
+*Committed on 2022-07-11*
