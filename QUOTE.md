@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Branch bound. Optimization.
+> Genetic algo. Evolution.
 
-*Committed on 2022-07-14*
+*Committed on 2022-07-15*
