@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Genetic algo. Evolution.
+> Neural net. Brain mimic.
 
-*Committed on 2022-07-15*
+*Committed on 2022-07-16*
