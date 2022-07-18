@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Machine learning. Data training.
+> Deep learning. Layer cake.
 
-*Committed on 2022-07-17*
+*Committed on 2022-07-18*
