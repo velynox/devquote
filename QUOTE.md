@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Model training. Brain washing.
+> Data cleaning. Mess removal.
 
-*Committed on 2022-07-19*
+*Committed on 2022-07-20*
