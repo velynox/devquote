@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Data cleaning. Mess removal.
+> Feature eng. Data crafting.
 
-*Committed on 2022-07-20*
+*Committed on 2022-07-21*
