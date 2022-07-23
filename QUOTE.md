@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Hyperparameter. Tuning knob.
+> Validation loss. Error check.
 
-*Committed on 2022-07-22*
+*Committed on 2022-07-23*
