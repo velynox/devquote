@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Validation loss. Error check.
+> Test accuracy. Score card.
 
-*Committed on 2022-07-23*
+*Committed on 2022-07-24*
