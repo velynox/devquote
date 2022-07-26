@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Overfitting model. Memorized.
+> Underfitting model. Clueless.
 
-*Committed on 2022-07-25*
+*Committed on 2022-07-26*
