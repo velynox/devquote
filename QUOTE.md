@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Batch norm. Normalization.
+> Activation func. Neuron fire.
 
-*Committed on 2022-07-29*
+*Committed on 2022-07-30*
