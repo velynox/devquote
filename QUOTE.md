@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Loss function. Error measure.
+> Optimizer adam. Gradient descent.
 
-*Committed on 2022-07-31*
+*Committed on 2022-08-01*
