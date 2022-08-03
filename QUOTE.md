@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Gradient descent. Hill climb.
+> Backpropagation. Error backward.
 
-*Committed on 2022-08-02*
+*Committed on 2022-08-03*
