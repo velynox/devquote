@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Backpropagation. Error backward.
+> Tensor flow. Google flow.
 
-*Committed on 2022-08-03*
+*Committed on 2022-08-04*
