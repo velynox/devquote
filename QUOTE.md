@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Keras simple. High level.
+> Jupyter note. Web notebook.
 
-*Committed on 2022-08-06*
+*Committed on 2022-08-07*
