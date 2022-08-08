@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Jupyter note. Web notebook.
+> Pandas data. Data frame.
 
-*Committed on 2022-08-07*
+*Committed on 2022-08-08*
