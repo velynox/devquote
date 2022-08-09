@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Pandas data. Data frame.
+> Numpy array. Math matrix.
 
-*Committed on 2022-08-08*
+*Committed on 2022-08-09*
