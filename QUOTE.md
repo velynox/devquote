@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Numpy array. Math matrix.
+> Scipy stats. Scientific lib.
 
-*Committed on 2022-08-09*
+*Committed on 2022-08-10*
