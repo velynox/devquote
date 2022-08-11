@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Scipy stats. Scientific lib.
+> Matplotlib plot. Graph draw.
 
-*Committed on 2022-08-10*
+*Committed on 2022-08-11*
