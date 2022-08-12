@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Matplotlib plot. Graph draw.
+> Seaborn plot. Pretty graph.
 
-*Committed on 2022-08-11*
+*Committed on 2022-08-12*
