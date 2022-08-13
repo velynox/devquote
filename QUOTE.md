@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Seaborn plot. Pretty graph.
+> Scikit learn. ML toolkit.
 
-*Committed on 2022-08-12*
+*Committed on 2022-08-13*
