@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Scikit learn. ML toolkit.
+> XGBoost tree. Boosted trees.
 
-*Committed on 2022-08-13*
+*Committed on 2022-08-14*
