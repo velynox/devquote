@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> XGBoost tree. Boosted trees.
+> LightGBM fast. Light gradient.
 
-*Committed on 2022-08-14*
+*Committed on 2022-08-15*
