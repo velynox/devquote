@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> CatBoost cat. Categorical boost.
+> Spark job. Big data.
 
-*Committed on 2022-08-16*
+*Committed on 2022-08-17*
