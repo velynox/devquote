@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> MapReduce step. Split process.
+> Hive query. SQL for Hadoop.
 
-*Committed on 2022-08-19*
+*Committed on 2022-08-20*
