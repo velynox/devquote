@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Kafka stream. Event stream.
+> Flink window. Stream process.
 
-*Committed on 2022-08-22*
+*Committed on 2022-08-23*
