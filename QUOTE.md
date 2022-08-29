@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Redis key. In-memory.
+> Neo4j node. Graph db.
 
-*Committed on 2022-08-28*
+*Committed on 2022-08-29*
