@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Solr search. Lucene server.
+> Lucene token. Search core.
 
-*Committed on 2022-08-31*
+*Committed on 2022-09-01*
