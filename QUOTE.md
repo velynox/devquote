@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Grafana panel. Monitor.
+> Prometheus metric. Time series.
 
-*Committed on 2022-09-03*
+*Committed on 2022-09-04*
