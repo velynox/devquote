@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Prometheus metric. Time series.
+> Alertmanager. Alert hub.
 
-*Committed on 2022-09-04*
+*Committed on 2022-09-05*
