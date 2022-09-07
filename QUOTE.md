@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Zipkin trace. Distributed trace.
+> Jaeger span. Tracing tool.
 
-*Committed on 2022-09-06*
+*Committed on 2022-09-07*
