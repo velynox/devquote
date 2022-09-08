@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Jaeger span. Tracing tool.
+> OpenTelemetry. Observability.
 
-*Committed on 2022-09-07*
+*Committed on 2022-09-08*
