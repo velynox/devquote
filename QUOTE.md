@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Service mesh. Microservice net.
+> Istio proxy. Sidecar.
 
-*Committed on 2022-09-09*
+*Committed on 2022-09-10*
