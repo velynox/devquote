@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Consul service. Service disc.
+> Nomad job. Scheduler.
 
-*Committed on 2022-09-12*
+*Committed on 2022-09-13*
