@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Nomad job. Scheduler.
+> Vault secret. Secret store.
 
-*Committed on 2022-09-13*
+*Committed on 2022-09-14*
