@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Vault secret. Secret store.
+> Packer image. Image build.
 
-*Committed on 2022-09-14*
+*Committed on 2022-09-15*
