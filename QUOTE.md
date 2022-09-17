@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Terraform state. Infra state.
+> Ansible play. Config mgmt.
 
-*Committed on 2022-09-16*
+*Committed on 2022-09-17*
