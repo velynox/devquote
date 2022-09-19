@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Chef recipe. Infra code.
+> Puppet manifest. Declarative.
 
-*Committed on 2022-09-18*
+*Committed on 2022-09-19*
