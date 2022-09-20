@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Puppet manifest. Declarative.
+> Salt state. Remote exec.
 
-*Committed on 2022-09-19*
+*Committed on 2022-09-20*
