@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Salt state. Remote exec.
+> Cfengine. Config engine.
 
-*Committed on 2022-09-20*
+*Committed on 2022-09-21*
