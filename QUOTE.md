@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Cfengine. Config engine.
+> NixOS config. Functional os.
 
-*Committed on 2022-09-21*
+*Committed on 2022-09-22*
