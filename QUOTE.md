@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Guix system. Scheme os.
+> Infrastructure code. IaC.
 
-*Committed on 2022-09-23*
+*Committed on 2022-09-24*
