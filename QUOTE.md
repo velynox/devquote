@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Infrastructure code. IaC.
+> GitOps flow. Git single source.
 
-*Committed on 2022-09-24*
+*Committed on 2022-09-25*
