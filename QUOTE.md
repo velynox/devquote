@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> GitOps flow. Git single source.
+> ArgoCD sync. K8s deploy.
 
-*Committed on 2022-09-25*
+*Committed on 2022-09-26*
