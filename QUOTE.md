@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Jenkins X. K8s jenkins.
+> Spinnaker pipe. Continuous delivery.
 
-*Committed on 2022-09-28*
+*Committed on 2022-09-29*
