@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Spinnaker pipe. Continuous delivery.
+> Drone CI. Container CI.
 
-*Committed on 2022-09-29*
+*Committed on 2022-09-30*
