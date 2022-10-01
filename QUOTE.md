@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Drone CI. Container CI.
+> Travis CI. Hosted CI.
 
-*Committed on 2022-09-30*
+*Committed on 2022-10-01*
