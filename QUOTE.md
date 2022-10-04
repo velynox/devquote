@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> CodeBuild. AWS CI.
+> CodePipeline. AWS pipe.
 
-*Committed on 2022-10-03*
+*Committed on 2022-10-04*
