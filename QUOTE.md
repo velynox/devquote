@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> CodePipeline. AWS pipe.
+> Azure DevOps. Azure CI.
 
-*Committed on 2022-10-04*
+*Committed on 2022-10-05*
