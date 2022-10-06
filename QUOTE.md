@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Azure DevOps. Azure CI.
+> GoCD. Flow CI.
 
-*Committed on 2022-10-05*
+*Committed on 2022-10-06*
