@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Concourse. Pipeline CI.
+> Buildkite. Agent CI.
 
-*Committed on 2022-10-07*
+*Committed on 2022-10-08*
