@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Buildkite. Agent CI.
+> Semaphore. CI box.
 
-*Committed on 2022-10-08*
+*Committed on 2022-10-09*
