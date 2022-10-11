@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> AppVeyor. Windows CI.
+> Bitrise. Mobile CI.
 
-*Committed on 2022-10-10*
+*Committed on 2022-10-11*
