@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Gradle build. Java build.
+> Maven pom. Java dep.
 
-*Committed on 2022-10-13*
+*Committed on 2022-10-14*
