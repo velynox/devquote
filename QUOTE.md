@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Ant xml. Java build.
+> Makefile. Build system.
 
-*Committed on 2022-10-15*
+*Committed on 2022-10-16*
