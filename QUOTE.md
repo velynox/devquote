@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> CMake list. C build.
+> Bazel target. Google build.
 
-*Committed on 2022-10-17*
+*Committed on 2022-10-18*
