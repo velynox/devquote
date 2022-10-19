@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Bazel target. Google build.
+> Buck build. Facebook build.
 
-*Committed on 2022-10-18*
+*Committed on 2022-10-19*
