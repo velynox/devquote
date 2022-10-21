@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Pants build. Twitter build.
+> Scons build. Python build.
 
-*Committed on 2022-10-20*
+*Committed on 2022-10-21*
