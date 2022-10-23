@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Ninja build. Small build.
+> Gyp file. Node build.
 
-*Committed on 2022-10-22*
+*Committed on 2022-10-23*
