@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Gn file. Chrome build.
+> Meson build. Fast build.
 
-*Committed on 2022-10-24*
+*Committed on 2022-10-25*
