@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Waf build. Python build.
+> Fabric task. Py deploy.
 
-*Committed on 2022-10-26*
+*Committed on 2022-10-27*
