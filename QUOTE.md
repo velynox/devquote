@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Fabric task. Py deploy.
+> Invoke task. Py task.
 
-*Committed on 2022-10-27*
+*Committed on 2022-10-28*
