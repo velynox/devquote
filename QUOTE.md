@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Invoke task. Py task.
+> PyInvoke. Task runner.
 
-*Committed on 2022-10-28*
+*Committed on 2022-10-29*
