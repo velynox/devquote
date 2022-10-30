@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> PyInvoke. Task runner.
+> Poetry lock. Py dep.
 
-*Committed on 2022-10-29*
+*Committed on 2022-10-30*
