@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Poetry lock. Py dep.
+> Pipenv graph. Py env.
 
-*Committed on 2022-10-30*
+*Committed on 2022-10-31*
