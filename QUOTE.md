@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Conda env. Data env.
+> Virtualenv. Py env.
 
-*Committed on 2022-11-01*
+*Committed on 2022-11-02*
