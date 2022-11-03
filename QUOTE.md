@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Virtualenv. Py env.
+> Venv folder. Py env.
 
-*Committed on 2022-11-02*
+*Committed on 2022-11-03*
