@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Pyenv global. Py version.
+> Pip freeze. Dep list.
 
-*Committed on 2022-11-04*
+*Committed on 2022-11-05*
