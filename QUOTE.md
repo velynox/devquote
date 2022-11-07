@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Wheel file. Py package.
+> Source dist. Py src.
 
-*Committed on 2022-11-06*
+*Committed on 2022-11-07*
