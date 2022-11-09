@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Setup.py. Old py pack.
+> Setup.cfg. Ini config.
 
-*Committed on 2022-11-08*
+*Committed on 2022-11-09*
