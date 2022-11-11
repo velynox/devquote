@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Pyproject.toml. New py pack.
+> Manifest.in. File list.
 
-*Committed on 2022-11-10*
+*Committed on 2022-11-11*
