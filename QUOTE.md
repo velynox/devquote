@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Dockerfile. Container recipe.
+> Docker compose. Multi container.
 
-*Committed on 2022-11-13*
+*Committed on 2022-11-14*
