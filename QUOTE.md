@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Dhall config. Config lang.
+> Cue lang. Constraint lang.
 
-*Committed on 2022-11-19*
+*Committed on 2022-11-20*
