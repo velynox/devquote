@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Pants config. Twitter build.
+> Replit. Online IDE.
 
-*Committed on 2022-11-25*
+*Committed on 2022-11-26*
