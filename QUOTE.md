@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Replit. Online IDE.
+> Glitch. Node app.
 
-*Committed on 2022-11-26*
+*Committed on 2022-11-27*
