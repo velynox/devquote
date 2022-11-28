@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Glitch. Node app.
+> CodeSandbox. Web IDE.
 
-*Committed on 2022-11-27*
+*Committed on 2022-11-28*
