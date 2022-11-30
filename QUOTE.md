@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> StackBlitz. Web IDE.
+> GitHub Codespaces. Cloud IDE.
 
-*Committed on 2022-11-29*
+*Committed on 2022-11-30*
