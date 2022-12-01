@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> GitHub Codespaces. Cloud IDE.
+> Gitpod. Cloud IDE.
 
-*Committed on 2022-11-30*
+*Committed on 2022-12-01*
