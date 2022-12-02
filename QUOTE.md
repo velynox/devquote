@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Gitpod. Cloud IDE.
+> JetBrains Fleet. New IDE.
 
-*Committed on 2022-12-01*
+*Committed on 2022-12-02*
