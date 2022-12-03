@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> JetBrains Fleet. New IDE.
+> Cursor editor. AI IDE.
 
-*Committed on 2022-12-02*
+*Committed on 2022-12-03*
