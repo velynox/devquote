@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Neovim config. Lua config.
+> Lua script. Scripting.
 
-*Committed on 2022-12-04*
+*Committed on 2022-12-05*
