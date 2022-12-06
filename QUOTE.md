@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Lua script. Scripting.
+> Vimrc file. Vim config.
 
-*Committed on 2022-12-05*
+*Committed on 2022-12-06*
