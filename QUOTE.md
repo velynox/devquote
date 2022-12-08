@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Emacs org. Org mode.
+> Org mode. Outlining.
 
-*Committed on 2022-12-07*
+*Committed on 2022-12-08*
