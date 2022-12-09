@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Org mode. Outlining.
+> Markdown doc. Documentation.
 
-*Committed on 2022-12-08*
+*Committed on 2022-12-09*
