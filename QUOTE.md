@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> ReSTructured. Python doc.
+> Latex file. Typesetting.
 
-*Committed on 2022-12-11*
+*Committed on 2022-12-12*
