@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> BibTex ref. References.
+> Doxygen doc. Code doc.
 
-*Committed on 2022-12-13*
+*Committed on 2022-12-14*
