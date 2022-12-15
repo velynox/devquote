@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Doxygen doc. Code doc.
+> Sphinx doc. Python doc.
 
-*Committed on 2022-12-14*
+*Committed on 2022-12-15*
