@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> MkDocs site. Static site.
+> Hugo blog. Static gen.
 
-*Committed on 2022-12-16*
+*Committed on 2022-12-17*
