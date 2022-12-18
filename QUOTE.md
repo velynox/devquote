@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Hugo blog. Static gen.
+> Jekyll post. Ruby static.
 
-*Committed on 2022-12-17*
+*Committed on 2022-12-18*
