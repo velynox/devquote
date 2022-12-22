@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> NuxtJS app. Vue SSR.
+> Gatsby site. React static.
 
-*Committed on 2022-12-21*
+*Committed on 2022-12-22*
