@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> React Native. Mobile app.
+> Flutter app. Dart mobile.
 
-*Committed on 2022-12-23*
+*Committed on 2022-12-24*
