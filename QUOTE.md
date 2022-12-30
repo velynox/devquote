@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> F# func. Dotnet func.
+> Go routine. Go concurrency.
 
-*Committed on 2022-12-29*
+*Committed on 2022-12-30*
