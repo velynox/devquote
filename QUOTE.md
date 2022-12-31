@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Go routine. Go concurrency.
+> Rust crate. Rust package.
 
-*Committed on 2022-12-30*
+*Committed on 2022-12-31*
