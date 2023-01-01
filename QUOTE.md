@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Rust crate. Rust package.
+> CPP template. C++ generics.
 
-*Committed on 2022-12-31*
+*Committed on 2023-01-01*
