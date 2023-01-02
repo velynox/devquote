@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> CPP template. C++ generics.
+> C header. C interface.
 
-*Committed on 2023-01-01*
+*Committed on 2023-01-02*
