@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> C header. C interface.
+> H file. Header file.
 
-*Committed on 2023-01-02*
+*Committed on 2023-01-03*
