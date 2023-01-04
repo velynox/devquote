@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> H file. Header file.
+> ObjC msg. Objective C.
 
-*Committed on 2023-01-03*
+*Committed on 2023-01-04*
