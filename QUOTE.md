@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> ObjC msg. Objective C.
+> Swift UI. Apple UI.
 
-*Committed on 2023-01-04*
+*Committed on 2023-01-05*
