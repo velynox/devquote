@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Swift UI. Apple UI.
+> Scala func. JVM func.
 
-*Committed on 2023-01-05*
+*Committed on 2023-01-06*
