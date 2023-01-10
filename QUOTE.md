@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Clojure repl. Lisp repl.
+> R stats. Data analysis.
 
-*Committed on 2023-01-09*
+*Committed on 2023-01-10*
