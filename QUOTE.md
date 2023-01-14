@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Wolfram math. Math engine.
+> Fortran num. Number crunch.
 
-*Committed on 2023-01-13*
+*Committed on 2023-01-14*
