@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Ada safe. Safety crit.
+> Vlang simple. Go alt.
 
-*Committed on 2023-01-16*
+*Committed on 2023-01-17*
