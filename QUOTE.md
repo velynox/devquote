@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> D lang sys. System lang.
+> Ocaml func. ML lang.
 
-*Committed on 2023-01-21*
+*Committed on 2023-01-22*
