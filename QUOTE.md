@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Ocaml func. ML lang.
+> Haskell monad. Pure func.
 
-*Committed on 2023-01-22*
+*Committed on 2023-01-23*
