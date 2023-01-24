@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Haskell monad. Pure func.
+> Idris type. Dep types.
 
-*Committed on 2023-01-23*
+*Committed on 2023-01-24*
