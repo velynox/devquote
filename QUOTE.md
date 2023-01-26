@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Agda proof. Proof assist.
+> Coq tactic. Theorem prover.
 
-*Committed on 2023-01-25*
+*Committed on 2023-01-26*
