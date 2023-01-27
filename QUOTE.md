@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Coq tactic. Theorem prover.
+> Lean math. Math lib.
 
-*Committed on 2023-01-26*
+*Committed on 2023-01-27*
