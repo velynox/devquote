@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Vhdl logic. Hardware desc.
+> SystemC. Hardware model.
 
-*Committed on 2023-01-29*
+*Committed on 2023-01-30*
