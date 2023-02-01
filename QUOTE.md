@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Chisel hw. Scala hw.
+> Rust embedded. Embedded Rust.
 
-*Committed on 2023-01-31*
+*Committed on 2023-02-01*
