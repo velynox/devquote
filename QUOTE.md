@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> C embedded. Embedded C.
+> Arduino sketch. Microcontrol.
 
-*Committed on 2023-02-02*
+*Committed on 2023-02-03*
