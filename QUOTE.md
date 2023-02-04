@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Arduino sketch. Microcontrol.
+> Raspberry Pi. SBC.
 
-*Committed on 2023-02-03*
+*Committed on 2023-02-04*
