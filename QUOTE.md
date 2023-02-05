@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Raspberry Pi. SBC.
+> ESP32 wifi. Microcontrol.
 
-*Committed on 2023-02-04*
+*Committed on 2023-02-05*
