@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> MicroPython. Python MCU.
+> CircuitPython. Adafruit Py.
 
-*Committed on 2023-02-06*
+*Committed on 2023-02-07*
