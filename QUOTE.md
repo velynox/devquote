@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> CircuitPython. Adafruit Py.
+> PlatformIO. IDE for MCU.
 
-*Committed on 2023-02-07*
+*Committed on 2023-02-08*
