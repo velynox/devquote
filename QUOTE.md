@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> PlatformIO. IDE for MCU.
+> OpenOCD. Debug tool.
 
-*Committed on 2023-02-08*
+*Committed on 2023-02-09*
