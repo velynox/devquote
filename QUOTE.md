@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> SWD interface. Serial debug.
+> ST-Link. ST debug.
 
-*Committed on 2023-02-11*
+*Committed on 2023-02-12*
