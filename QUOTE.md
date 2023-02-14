@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> J-Link. Segger debug.
+> GDB server. Debug server.
 
-*Committed on 2023-02-13*
+*Committed on 2023-02-14*
