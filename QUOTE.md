@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> GDB server. Debug server.
+> QEMU emu. Emulator.
 
-*Committed on 2023-02-14*
+*Committed on 2023-02-15*
