@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> QEMU emu. Emulator.
+> Docker arm. Arm container.
 
-*Committed on 2023-02-15*
+*Committed on 2023-02-16*
