@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Stdlib docs. Standard lib.
+> Api docs. API reference.
 
-*Committed on 2023-02-20*
+*Committed on 2023-02-21*
