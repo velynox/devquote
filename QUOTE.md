@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Api docs. API reference.
+> Sdk docs. SDK guide.
 
-*Committed on 2023-02-21*
+*Committed on 2023-02-22*
