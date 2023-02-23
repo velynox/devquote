@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Sdk docs. SDK guide.
+> Guide book. Tutorial.
 
-*Committed on 2023-02-22*
+*Committed on 2023-02-23*
