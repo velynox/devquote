@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Tutorial vid. How to.
+> Course learn. Education.
 
-*Committed on 2023-02-24*
+*Committed on 2023-02-25*
