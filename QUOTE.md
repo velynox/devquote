@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Course learn. Education.
+> Cert exam. Certification.
 
-*Committed on 2023-02-25*
+*Committed on 2023-02-26*
