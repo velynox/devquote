@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Interview prep. Job hunt.
+> Resume update. CV polish.
 
-*Committed on 2023-02-27*
+*Committed on 2023-02-28*
