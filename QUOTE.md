@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Resume update. CV polish.
+> LinkedIn post. Professional net.
 
-*Committed on 2023-02-28*
+*Committed on 2023-03-01*
