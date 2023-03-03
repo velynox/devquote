@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Tweet thread. Micro blog.
+> Blog draft. Writing.
 
-*Committed on 2023-03-02*
+*Committed on 2023-03-03*
