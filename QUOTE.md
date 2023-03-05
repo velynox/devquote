@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Dev post. Article.
+> Medium art. Blog platform.
 
-*Committed on 2023-03-04*
+*Committed on 2023-03-05*
