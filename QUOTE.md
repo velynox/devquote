@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Medium art. Blog platform.
+> Substack news. Newsletter.
 
-*Committed on 2023-03-05*
+*Committed on 2023-03-06*
