@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Substack news. Newsletter.
+> Newsletter sub. Email list.
 
-*Committed on 2023-03-06*
+*Committed on 2023-03-07*
