@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Newsletter sub. Email list.
+> Podcast ep. Audio learn.
 
-*Committed on 2023-03-07*
+*Committed on 2023-03-08*
