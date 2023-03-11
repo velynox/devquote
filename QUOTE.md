@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Twitch stream. Live code.
+> Discord chat. Community.
 
-*Committed on 2023-03-10*
+*Committed on 2023-03-11*
