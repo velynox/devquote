@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> HN comment. Hacker News.
+> Lobste story. Tech news.
 
-*Committed on 2023-03-14*
+*Committed on 2023-03-15*
