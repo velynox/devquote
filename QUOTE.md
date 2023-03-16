@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Lobste story. Tech news.
+> Forum post. Discussion board.
 
-*Committed on 2023-03-15*
+*Committed on 2023-03-16*
