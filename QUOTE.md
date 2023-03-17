@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Forum post. Discussion board.
+> Mailing list. Email group.
 
-*Committed on 2023-03-16*
+*Committed on 2023-03-17*
