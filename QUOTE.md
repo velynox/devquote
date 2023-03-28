@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Watch on. Repo notif.
+> Clone ssh. Git clone.
 
-*Committed on 2023-03-27*
+*Committed on 2023-03-28*
