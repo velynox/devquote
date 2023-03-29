@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Clone ssh. Git clone.
+> Pull https. Git pull.
 
-*Committed on 2023-03-28*
+*Committed on 2023-03-29*
