@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Pull https. Git pull.
+> Push auth. Git push.
 
-*Committed on 2023-03-29*
+*Committed on 2023-03-30*
