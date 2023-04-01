@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Fetch all. Git fetch.
+> Rebase onto. Git rebase.
 
-*Committed on 2023-03-31*
+*Committed on 2023-04-01*
