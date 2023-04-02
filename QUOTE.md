@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Rebase onto. Git rebase.
+> Merge squash. Single commit.
 
-*Committed on 2023-04-01*
+*Committed on 2023-04-02*
