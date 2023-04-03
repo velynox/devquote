@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Merge squash. Single commit.
+> Cherry pick. Select commit.
 
-*Committed on 2023-04-02*
+*Committed on 2023-04-03*
