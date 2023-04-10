@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Log graph. Git log.
+> Show ref. Git show.
 
-*Committed on 2023-04-09*
+*Committed on 2023-04-10*
