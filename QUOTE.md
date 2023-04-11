@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Show ref. Git show.
+> Tag list. Git tag.
 
-*Committed on 2023-04-10*
+*Committed on 2023-04-11*
