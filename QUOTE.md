@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Branch a. Git branch.
+> Remote v. Git remote.
 
-*Committed on 2023-04-12*
+*Committed on 2023-04-13*
