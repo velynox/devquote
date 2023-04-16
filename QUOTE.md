@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Alias set. Git alias.
+> Ignore gen. Gitignore.
 
-*Committed on 2023-04-15*
+*Committed on 2023-04-16*
