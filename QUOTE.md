@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Server recv. Git receive.
+> Post-receive. Server hook.
 
-*Committed on 2023-04-20*
+*Committed on 2023-04-21*
