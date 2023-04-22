@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Post-receive. Server hook.
+> Pre-commit. Client hook.
 
-*Committed on 2023-04-21*
+*Committed on 2023-04-22*
