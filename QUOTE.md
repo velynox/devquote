@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Pre-commit. Client hook.
+> Commit-msg. Message hook.
 
-*Committed on 2023-04-22*
+*Committed on 2023-04-23*
