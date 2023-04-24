@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Commit-msg. Message hook.
+> Husky install. Git hooks.
 
-*Committed on 2023-04-23*
+*Committed on 2023-04-24*
