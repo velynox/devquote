@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Husky install. Git hooks.
+> Lint-staged. Pre-commit lint.
 
-*Committed on 2023-04-24*
+*Committed on 2023-04-25*
