@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Eslint check. JS lint.
+> Stylelint. CSS lint.
 
-*Committed on 2023-04-27*
+*Committed on 2023-04-28*
