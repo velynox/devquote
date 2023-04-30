@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> PhpCsFixer. PHP fixer.
+> PHP_CodeSniffer. PHP lint.
 
-*Committed on 2023-04-29*
+*Committed on 2023-04-30*
