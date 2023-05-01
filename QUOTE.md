@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> PHP_CodeSniffer. PHP lint.
+> Black fmt. Python fmt.
 
-*Committed on 2023-04-30*
+*Committed on 2023-05-01*
