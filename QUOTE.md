@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Isort imp. Import sort.
+> MyPy type. Type check.
 
-*Committed on 2023-05-02*
+*Committed on 2023-05-03*
