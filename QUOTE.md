@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> MyPy type. Type check.
+> Pylint err. Python lint.
 
-*Committed on 2023-05-03*
+*Committed on 2023-05-04*
