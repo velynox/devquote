@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Pylint err. Python lint.
+> Flake8 style. Py style.
 
-*Committed on 2023-05-04*
+*Committed on 2023-05-05*
