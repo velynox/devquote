@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Flake8 style. Py style.
+> Bandit sec. Py sec.
 
-*Committed on 2023-05-05*
+*Committed on 2023-05-06*
