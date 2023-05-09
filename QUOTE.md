@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> SonarQube. Code quality.
+> CodeClimate. Quality check.
 
-*Committed on 2023-05-08*
+*Committed on 2023-05-09*
