@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Snyk vuln. Sec check.
+> GitHub adv. Sec adv.
 
-*Committed on 2023-05-15*
+*Committed on 2023-05-16*
