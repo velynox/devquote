@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> GitHub adv. Sec adv.
+> Npm audit. JS sec.
 
-*Committed on 2023-05-16*
+*Committed on 2023-05-17*
