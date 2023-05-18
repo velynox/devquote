@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Npm audit. JS sec.
+> Yarn audit. JS sec.
 
-*Committed on 2023-05-17*
+*Committed on 2023-05-18*
