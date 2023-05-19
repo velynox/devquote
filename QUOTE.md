@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Yarn audit. JS sec.
+> Pip audit. Py sec.
 
-*Committed on 2023-05-18*
+*Committed on 2023-05-19*
