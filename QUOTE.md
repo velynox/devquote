@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Maven enforcer. Java rules.
+> Gradle ver. Java check.
 
-*Committed on 2023-05-24*
+*Committed on 2023-05-25*
