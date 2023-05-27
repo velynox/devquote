@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Sbt dep. Scala dep.
+> Lein dep. Clojure dep.
 
-*Committed on 2023-05-26*
+*Committed on 2023-05-27*
