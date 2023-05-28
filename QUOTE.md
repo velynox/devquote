@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Lein dep. Clojure dep.
+> Dune dep. OCaml dep.
 
-*Committed on 2023-05-27*
+*Committed on 2023-05-28*
