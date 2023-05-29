@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Dune dep. OCaml dep.
+> Opam pin. OCaml pkg.
 
-*Committed on 2023-05-28*
+*Committed on 2023-05-29*
