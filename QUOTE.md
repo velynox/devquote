@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Opam pin. OCaml pkg.
+> Nixpkgs ver. Nix pkgs.
 
-*Committed on 2023-05-29*
+*Committed on 2023-05-30*
