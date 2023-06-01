@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Spacemacs lay. Emacs conf.
+> Doom config. Emacs conf.
 
-*Committed on 2023-05-31*
+*Committed on 2023-06-01*
