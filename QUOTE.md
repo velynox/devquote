@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Vanilla config. Bare bones.
+> Terminal mul. Tmux.
 
-*Committed on 2023-06-02*
+*Committed on 2023-06-03*
