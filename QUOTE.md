@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Tmux conf. Terminal conf.
+> Screen rc. Terminal conf.
 
-*Committed on 2023-06-04*
+*Committed on 2023-06-05*
