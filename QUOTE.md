@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Screen rc. Terminal conf.
+> Zsh theme. Shell prompt.
 
-*Committed on 2023-06-05*
+*Committed on 2023-06-06*
