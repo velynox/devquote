@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Zsh theme. Shell prompt.
+> OhMyPosh. Prompt engine.
 
-*Committed on 2023-06-06*
+*Committed on 2023-06-07*
