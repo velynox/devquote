@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Agile sprint. Iteration.
+> Scrum master. Scrum lead.
 
-*Committed on 2023-06-09*
+*Committed on 2023-06-10*
