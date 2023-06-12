@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Product owner. Stakeholder.
+> Backlog refine. Grooming.
 
-*Committed on 2023-06-11*
+*Committed on 2023-06-12*
