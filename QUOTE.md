@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Daily stand. Standup.
+> Sprint rev. Demo.
 
-*Committed on 2023-06-14*
+*Committed on 2023-06-15*
