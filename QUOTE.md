@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Sprint rev. Demo.
+> Retro spec. Retrospective.
 
-*Committed on 2023-06-15*
+*Committed on 2023-06-16*
