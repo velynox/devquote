@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Retro spec. Retrospective.
+> Story point. Estimation.
 
-*Committed on 2023-06-16*
+*Committed on 2023-06-17*
