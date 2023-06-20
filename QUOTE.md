@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Burn down. Progress.
+> Burn up. Work added.
 
-*Committed on 2023-06-19*
+*Committed on 2023-06-20*
