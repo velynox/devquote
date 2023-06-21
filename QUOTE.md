@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Burn up. Work added.
+> Kanban board. Workflow.
 
-*Committed on 2023-06-20*
+*Committed on 2023-06-21*
