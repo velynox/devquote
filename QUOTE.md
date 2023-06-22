@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Kanban board. Workflow.
+> WIP limit. Work in progress.
 
-*Committed on 2023-06-21*
+*Committed on 2023-06-22*
