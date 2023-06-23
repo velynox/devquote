@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> WIP limit. Work in progress.
+> Blocked item. Impediment.
 
-*Committed on 2023-06-22*
+*Committed on 2023-06-23*
