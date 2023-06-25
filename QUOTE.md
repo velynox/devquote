@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Risk log. Risk register.
+> Action item. Task.
 
-*Committed on 2023-06-24*
+*Committed on 2023-06-25*
