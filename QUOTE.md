@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Action item. Task.
+> Decision log. Record.
 
-*Committed on 2023-06-25*
+*Committed on 2023-06-26*
