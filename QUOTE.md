@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Meeting note. Minutes.
+> Email draft. Writing.
 
-*Committed on 2023-06-27*
+*Committed on 2023-06-28*
