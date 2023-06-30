@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Report sent. Done.
+> Preso deck. Slides.
 
-*Committed on 2023-06-29*
+*Committed on 2023-06-30*
