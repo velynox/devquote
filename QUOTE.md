@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Preso deck. Slides.
+> Demo prep. Rehearsal.
 
-*Committed on 2023-06-30*
+*Committed on 2023-07-01*
