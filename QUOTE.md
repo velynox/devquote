@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Env setup. Config.
+> Data seed. Fixtures.
 
-*Committed on 2023-07-02*
+*Committed on 2023-07-03*
