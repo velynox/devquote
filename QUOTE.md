@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> UAT pass. Acceptance.
+> Prod dep. Deployment.
 
-*Committed on 2023-07-05*
+*Committed on 2023-07-06*
