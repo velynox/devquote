@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Prod dep. Deployment.
+> Monit check. Monitoring.
 
-*Committed on 2023-07-06*
+*Committed on 2023-07-07*
