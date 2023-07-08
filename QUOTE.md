@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Monit check. Monitoring.
+> Alert on. Notification.
 
-*Committed on 2023-07-07*
+*Committed on 2023-07-08*
