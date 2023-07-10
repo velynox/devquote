@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Incident log. Record.
+> Root cause. Analysis.
 
-*Committed on 2023-07-09*
+*Committed on 2023-07-10*
