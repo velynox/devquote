@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Conf talk. Presentation.
+> Hackathon. Coding event.
 
-*Committed on 2023-07-15*
+*Committed on 2023-07-16*
