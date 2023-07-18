@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Side proj. Pet project.
+> Open src. Community.
 
-*Committed on 2023-07-17*
+*Committed on 2023-07-18*
