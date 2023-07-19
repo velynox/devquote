@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Open src. Community.
+> Learn new. Education.
 
-*Committed on 2023-07-18*
+*Committed on 2023-07-19*
