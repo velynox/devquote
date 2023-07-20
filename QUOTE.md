@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Learn new. Education.
+> Teach old. Mentoring.
 
-*Committed on 2023-07-19*
+*Committed on 2023-07-20*
