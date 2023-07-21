@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Teach old. Mentoring.
+> Share knowledge. Communication.
 
-*Committed on 2023-07-20*
+*Committed on 2023-07-21*
