@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Share knowledge. Communication.
+> Grow team. Hiring.
 
-*Committed on 2023-07-21*
+*Committed on 2023-07-22*
