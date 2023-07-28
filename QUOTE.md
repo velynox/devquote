@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Pair sess. Pairing.
+> Offer made. Job offer.
 
-*Committed on 2023-07-27*
+*Committed on 2023-07-28*
