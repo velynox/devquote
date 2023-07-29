@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Offer made. Job offer.
+> Start date. Onboarding.
 
-*Committed on 2023-07-28*
+*Committed on 2023-07-29*
