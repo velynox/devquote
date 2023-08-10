@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Weekend off. Rest.
+> Holiday plan. Vacation.
 
-*Committed on 2023-08-09*
+*Committed on 2023-08-10*
