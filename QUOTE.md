@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Sick day. Health.
+> Wfh day. Remote.
 
-*Committed on 2023-08-11*
+*Committed on 2023-08-12*
