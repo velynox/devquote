@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Office day. Commute.
+> Commute read. Book.
 
-*Committed on 2023-08-13*
+*Committed on 2023-08-14*
