@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Lunch walk. Break.
+> Team dinner. Social.
 
-*Committed on 2023-08-16*
+*Committed on 2023-08-17*
