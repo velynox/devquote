@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Xmas party. Holiday.
+> Summer party. Event.
 
-*Committed on 2023-08-20*
+*Committed on 2023-08-21*
