@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Retirement. End.
+> Farewell. Goodbye.
 
-*Committed on 2023-08-22*
+*Committed on 2023-08-23*
