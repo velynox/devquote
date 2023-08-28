@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> AI will replace developers. Eventually it will know CSS centering.
+> Copilot suggested this code. I take no responsibility.
 
-*Committed on 2023-08-27*
+*Committed on 2023-08-28*
