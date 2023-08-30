@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> My job is safe. The AI can't understand my spaghetti code.
+> Prompt engineering: The art of begging a robot to do your job.
 
-*Committed on 2023-08-29*
+*Committed on 2023-08-30*
