@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Prompt engineering: The art of begging a robot to do your job.
+> The AI passed the Turing test but failed the 'Works on my machine' test.
 
-*Committed on 2023-08-30*
+*Committed on 2023-08-31*
