@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The AI passed the Turing test but failed the 'Works on my machine' test.
+> I asked the AI for a quote. It generated a haiku about segfaults.
 
-*Committed on 2023-08-31*
+*Committed on 2023-09-01*
