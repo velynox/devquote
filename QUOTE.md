@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> I asked the AI for a quote. It generated a haiku about segfaults.
+> Generative AI: Generating technical debt at the speed of light.
 
-*Committed on 2023-09-01*
+*Committed on 2023-09-02*
