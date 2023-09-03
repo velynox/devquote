@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Generative AI: Generating technical debt at the speed of light.
+> The AI hallucinated a library. I installed it. Now I am enlightened.
 
-*Committed on 2023-09-02*
+*Committed on 2023-09-03*
