@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The AI hallucinated a library. I installed it. Now I am enlightened.
+> AI is just a fancy word for 'if-else' statements written by a neural net.
 
-*Committed on 2023-09-03*
+*Committed on 2023-09-04*
