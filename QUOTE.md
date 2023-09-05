@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> AI is just a fancy word for 'if-else' statements written by a neural net.
+> The AI overlord requires more RAM. Tribute accepted.
 
-*Committed on 2023-09-04*
+*Committed on 2023-09-05*
