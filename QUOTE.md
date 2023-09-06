@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The AI overlord requires more RAM. Tribute accepted.
+> Copilot wrote 80% of the code. The other 80% was debugging it.
 
-*Committed on 2023-09-05*
+*Committed on 2023-09-06*
