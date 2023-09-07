@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Copilot wrote 80% of the code. The other 80% was debugging it.
+> Siri, deploy to production. Just kidding, I don't have rights.
 
-*Committed on 2023-09-06*
+*Committed on 2023-09-07*
