@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> AI won't take my job until it learns how to deal with legacy PHP.
+> Neural networks are just matryoshka dolls of linear regression.
 
-*Committed on 2023-09-08*
+*Committed on 2023-09-09*
