@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Neural networks are just matryoshka dolls of linear regression.
+> Machine Learning: Teaching a computer to be wrong with confidence.
 
-*Committed on 2023-09-09*
+*Committed on 2023-09-10*
