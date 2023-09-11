@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Machine Learning: Teaching a computer to be wrong with confidence.
+> I tried to explain recursion to the AI. Stack overflow.
 
-*Committed on 2023-09-10*
+*Committed on 2023-09-11*
