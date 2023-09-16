@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The AI optimised my code by deleting the database.
+> Self-driving cars are just LISP machines on wheels.
 
-*Committed on 2023-09-15*
+*Committed on 2023-09-16*
