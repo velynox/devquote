@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Self-driving cars are just LISP machines on wheels.
+> I asked AI to fix the bug. It fixed the user.
 
-*Committed on 2023-09-16*
+*Committed on 2023-09-17*
