@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> GPT-4 thinks my code is perfect. I fear for the future.
+> AI Ethics: Teaching a robot why 'rm -rf /' is rude.
 
-*Committed on 2023-09-18*
+*Committed on 2023-09-19*
