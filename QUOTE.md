@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> AI Ethics: Teaching a robot why 'rm -rf /' is rude.
+> The singularity is near. Skynet just needs to solve CORS first.
 
-*Committed on 2023-09-19*
+*Committed on 2023-09-20*
