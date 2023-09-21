@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The singularity is near. Skynet just needs to solve CORS first.
+> AI will replace us. Just kidding, who will write the prompts?
 
-*Committed on 2023-09-20*
+*Committed on 2023-09-21*
