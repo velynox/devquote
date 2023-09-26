@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Deep learning: Deep trouble.
+> AI can write code, but can it drink coffee?
 
-*Committed on 2023-09-25*
+*Committed on 2023-09-26*
