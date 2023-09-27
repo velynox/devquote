@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> AI can write code, but can it drink coffee?
+> The AI suggested I use jQuery. I turned it off.
 
-*Committed on 2023-09-26*
+*Committed on 2023-09-27*
