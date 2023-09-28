@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The AI suggested I use jQuery. I turned it off.
+> Big Data: Bigger problems.
 
-*Committed on 2023-09-27*
+*Committed on 2023-09-28*
