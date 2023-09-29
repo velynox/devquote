@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Big Data: Bigger problems.
+> AI will take over the world, but first, npm install.
 
-*Committed on 2023-09-28*
+*Committed on 2023-09-29*
