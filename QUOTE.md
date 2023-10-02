@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> My AI pair programmer is faster, but I have better taste in fonts.
+> AI generated tests. They all pass. The app crashes.
 
-*Committed on 2023-10-01*
+*Committed on 2023-10-02*
