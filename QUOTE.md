@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> AI generated tests. They all pass. The app crashes.
+> The AI thinks 'foo' and 'bar' are real words.
 
-*Committed on 2023-10-02*
+*Committed on 2023-10-03*
