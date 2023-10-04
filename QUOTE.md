@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The AI thinks 'foo' and 'bar' are real words.
+> I am not a developer, I am a prompt engineer. (Don't tell HR).
 
-*Committed on 2023-10-03*
+*Committed on 2023-10-04*
