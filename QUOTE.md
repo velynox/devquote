@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The AI detected a race condition. It won.
+> GPT-5 will finally understand pointer arithmetic.
 
-*Committed on 2023-10-05*
+*Committed on 2023-10-06*
