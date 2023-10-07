@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> GPT-5 will finally understand pointer arithmetic.
+> AI: Artificial Incompetence.
 
-*Committed on 2023-10-06*
+*Committed on 2023-10-07*
