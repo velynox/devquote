@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> AI: Artificial Incompetence.
+> The AI read the docs. It didn't understand them either.
 
-*Committed on 2023-10-07*
+*Committed on 2023-10-08*
