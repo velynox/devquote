@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> I asked AI to optimize my SQL. It dropped the table.
+> The AI is writing code. I am writing an apology letter.
 
-*Committed on 2023-10-10*
+*Committed on 2023-10-11*
