@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The AI is writing code. I am writing an apology letter.
+> AI is the future. The future is buggy.
 
-*Committed on 2023-10-11*
+*Committed on 2023-10-12*
