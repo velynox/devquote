@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> I asked the AI to write a comment. It wrote a novel.
+> The AI thinks technical debt is a good thing.
 
-*Committed on 2023-10-13*
+*Committed on 2023-10-14*
