@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The AI thinks technical debt is a good thing.
+> My job is safe until the AI learns how to debug CSS.
 
-*Committed on 2023-10-14*
+*Committed on 2023-10-15*
