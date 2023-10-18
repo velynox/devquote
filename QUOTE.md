@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The AI generated a regex. Now I have two problems.
+> I taught the AI to code. It taught me humility.
 
-*Committed on 2023-10-17*
+*Committed on 2023-10-18*
