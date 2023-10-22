@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Copilot is just StackOverflow with extra steps.
+> AI won't replace me. It can't handle the meetings.
 
-*Committed on 2023-10-21*
+*Committed on 2023-10-22*
