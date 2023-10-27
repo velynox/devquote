@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The AI learned to code from Reddit. It's very toxic now.
+> I fear not the AI. I fear the lack of documentation.
 
-*Committed on 2023-10-26*
+*Committed on 2023-10-27*
