@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The AI generated a quote. It was just screaming.
+> AI will take our jobs. But who will fix the printer?
 
-*Committed on 2023-10-28*
+*Committed on 2023-10-29*
