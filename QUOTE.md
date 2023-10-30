@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> AI will take our jobs. But who will fix the printer?
+> The AI thinks recursive acronyms are funny. It's not wrong.
 
-*Committed on 2023-10-29*
+*Committed on 2023-10-30*
