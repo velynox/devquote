@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The AI thinks recursive acronyms are funny. It's not wrong.
+> AI is just a fancy autocomplete on steroids.
 
-*Committed on 2023-10-30*
+*Committed on 2023-10-31*
