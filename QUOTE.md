@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> AI is just a fancy autocomplete on steroids.
+> The AI is still learning. It just learned to segfault.
 
-*Committed on 2023-10-31*
+*Committed on 2023-11-01*
