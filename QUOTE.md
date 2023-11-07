@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> AI is the new blockchain. Hype cycle engaged.
+> The AI thinks it's a senior dev. It demands a raise.
 
-*Committed on 2023-11-06*
+*Committed on 2023-11-07*
