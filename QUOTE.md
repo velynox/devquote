@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The AI thinks it's a senior dev. It demands a raise.
+> AI will replace us. Then it will need tech support.
 
-*Committed on 2023-11-07*
+*Committed on 2023-11-08*
