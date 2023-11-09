@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> AI will replace us. Then it will need tech support.
+> I asked the AI to pair program. It fell asleep.
 
-*Committed on 2023-11-08*
+*Committed on 2023-11-09*
