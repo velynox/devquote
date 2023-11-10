@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> I asked the AI to pair program. It fell asleep.
+> The AI thinks 'Hello World' is enterprise software.
 
-*Committed on 2023-11-09*
+*Committed on 2023-11-10*
