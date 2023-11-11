@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The AI thinks 'Hello World' is enterprise software.
+> AI is just a sandwich. Logic is the bread.
 
-*Committed on 2023-11-10*
+*Committed on 2023-11-11*
