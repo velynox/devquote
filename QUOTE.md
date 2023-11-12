@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> AI is just a sandwich. Logic is the bread.
+> The AI suggested a rewrite. In Rust. For a PHP app.
 
-*Committed on 2023-11-11*
+*Committed on 2023-11-12*
