@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> I asked the AI for a dependency. It installed the internet.
+> AI will take our jobs. Then it will unionize.
 
-*Committed on 2023-11-16*
+*Committed on 2023-11-17*
