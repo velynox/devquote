@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> AI will take our jobs. Then it will unionize.
+> The AI thinks technical debt is a retirement plan.
 
-*Committed on 2023-11-17*
+*Committed on 2023-11-18*
