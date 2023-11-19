@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The AI thinks technical debt is a retirement plan.
+> I asked the AI to explain quantum computing. It blue screened.
 
-*Committed on 2023-11-18*
+*Committed on 2023-11-19*
