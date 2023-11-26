@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> I asked the AI to configure the server. It burned down.
+> AI: Automated Insanity.
 
-*Committed on 2023-11-25*
+*Committed on 2023-11-26*
