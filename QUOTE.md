@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> AI: Automated Insanity.
+> The AI thinks it's a comedian. It's not.
 
-*Committed on 2023-11-26*
+*Committed on 2023-11-27*
