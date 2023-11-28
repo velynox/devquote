@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The AI thinks it's a comedian. It's not.
+> I asked the AI to deploy. It deleted production.
 
-*Committed on 2023-11-27*
+*Committed on 2023-11-28*
