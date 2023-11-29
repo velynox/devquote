@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> I asked the AI to deploy. It deleted production.
+> AI is the new electricity. Expensive and dangerous.
 
-*Committed on 2023-11-28*
+*Committed on 2023-11-29*
