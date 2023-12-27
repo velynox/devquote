@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> json_decode returns null. Check json_last_error().
+> CORS policy blocked. API unreachable. Typical.
 
-*Committed on 2023-12-26*
+*Committed on 2023-12-27*
