@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> REST is best. SOAP is a bubble.
+> Database locked. SQLite in prod? Oops.
 
-*Committed on 2023-12-28*
+*Committed on 2023-12-29*
