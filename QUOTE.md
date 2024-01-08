@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Client changed requirements. Again.
+> Documentation is like sex: better than nothing.
 
-*Committed on 2024-01-07*
+*Committed on 2024-01-08*
