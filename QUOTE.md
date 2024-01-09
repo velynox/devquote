@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Documentation is like sex: better than nothing.
+> Read the manual. Manual is outdated.
 
-*Committed on 2024-01-08*
+*Committed on 2024-01-09*
