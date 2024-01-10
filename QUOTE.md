@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Read the manual. Manual is outdated.
+> Helped a junior dev. Felt like a senior.
 
-*Committed on 2024-01-09*
+*Committed on 2024-01-10*
