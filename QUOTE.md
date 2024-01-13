@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Code review: 'Looks good to me'. Danger words.
+> Rubber duck debugging. The duck is confused.
 
-*Committed on 2024-01-12*
+*Committed on 2024-01-13*
