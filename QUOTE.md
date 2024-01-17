@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Webpack build time: Enough to brew coffee.
+> Node modules folder weighs 500MB. Empty project.
 
-*Committed on 2024-01-16*
+*Committed on 2024-01-17*
