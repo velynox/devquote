@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> npm audit fix. Broke the lockfile.
+> Security vulnerability found in a dependency.
 
-*Committed on 2024-01-18*
+*Committed on 2024-01-19*
