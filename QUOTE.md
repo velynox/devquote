@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> N+1 problem? Just eager load it.
+> Middleware added for auth. Security by obscurity.
 
-*Committed on 2024-01-24*
+*Committed on 2024-01-25*
