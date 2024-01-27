@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Exception handler catches all. Too broad? Probably.
+> Var dump died. Screen is white. Classic PHP.
 
-*Committed on 2024-01-26*
+*Committed on 2024-01-27*
