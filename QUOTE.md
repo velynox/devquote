@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Var dump died. Screen is white. Classic PHP.
+> Xdebug configured. Step debugging is a dream.
 
-*Committed on 2024-01-27*
+*Committed on 2024-01-28*
