@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Xdebug configured. Step debugging is a dream.
+> Error 500. No logs. Check permissions.
 
-*Committed on 2024-01-28*
+*Committed on 2024-01-29*
