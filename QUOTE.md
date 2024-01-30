@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Error 500. No logs. Check permissions.
+> Permissions 777. Security team screaming.
 
-*Committed on 2024-01-29*
+*Committed on 2024-01-30*
