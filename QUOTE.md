@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> HTTPS enforced. Green lock acquired.
+> Cookie not set. GDPR strikes back.
 
-*Committed on 2024-02-03*
+*Committed on 2024-02-04*
