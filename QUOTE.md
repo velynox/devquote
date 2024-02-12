@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> SOAP API integration from 2005. Pain.
+> PDF generation. wkhtmltopdf to the rescue.
 
-*Committed on 2024-02-11*
+*Committed on 2024-02-12*
