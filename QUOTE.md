@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> PDF generation. wkhtmltopdf to the rescue.
+> Email sending. SMTP handshake failed.
 
-*Committed on 2024-02-12*
+*Committed on 2024-02-13*
