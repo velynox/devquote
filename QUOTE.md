@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Email sending. SMTP handshake failed.
+> Spam filter caught the mail. Check DKIM.
 
-*Committed on 2024-02-13*
+*Committed on 2024-02-14*
