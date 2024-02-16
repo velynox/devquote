@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> HTML email rendering in Outlook. Broken tables.
+> API rate limit hit. 429 Too Many Requests.
 
-*Committed on 2024-02-15*
+*Committed on 2024-02-16*
