@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> OPcache cleared. Performance boost.
+> JIT compiler enabled in PHP 8. Speed.
 
-*Committed on 2024-02-20*
+*Committed on 2024-02-21*
