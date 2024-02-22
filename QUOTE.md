@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> JIT compiler enabled in PHP 8. Speed.
+> Vim exit failed. Stuck in editor.
 
-*Committed on 2024-02-21*
+*Committed on 2024-02-22*
