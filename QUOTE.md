@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Vim exit failed. Stuck in editor.
+> VS Code crashed. Electron apps heavy.
 
-*Committed on 2024-02-22*
+*Committed on 2024-02-23*
