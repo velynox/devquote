@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> VS Code crashed. Electron apps heavy.
+> IntelliJ indexing. CPU at 100%.
 
-*Committed on 2024-02-23*
+*Committed on 2024-02-24*
