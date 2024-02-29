@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Bash script written. Portability key.
+> Sudo used. Power unleashed.
 
-*Committed on 2024-02-28*
+*Committed on 2024-02-29*
