@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> S3 bucket permissions. Public access blocked.
+> DNS propagation. Wait 24 hours.
 
-*Committed on 2024-03-05*
+*Committed on 2024-03-06*
