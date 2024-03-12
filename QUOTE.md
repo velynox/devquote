@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Two-factor auth enabled. Google Authenticator.
+> OAuth2 flow implemented. Social login.
 
-*Committed on 2024-03-11*
+*Committed on 2024-03-12*
