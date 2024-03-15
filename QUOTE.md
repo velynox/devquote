@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> GDPR compliance. Data privacy.
+> Cookie consent banner. Annoying but necessary.
 
-*Committed on 2024-03-14*
+*Committed on 2024-03-15*
