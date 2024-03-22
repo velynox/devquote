@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Logs aggregated. Kibana dashboards.
+> Alert triggered. PagerDuty calling.
 
-*Committed on 2024-03-21*
+*Committed on 2024-03-22*
