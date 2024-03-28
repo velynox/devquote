@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Remote work life. Pajamas on.
+> Zoom call. Camera off.
 
-*Committed on 2024-03-27*
+*Committed on 2024-03-28*
