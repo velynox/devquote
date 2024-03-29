@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Zoom call. Camera off.
+> Screen sharing. IDE exposed.
 
-*Committed on 2024-03-28*
+*Committed on 2024-03-29*
