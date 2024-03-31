@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Architecture reviewed. Monolith to Microservices.
+> Tech stack decided. PHP Backend, JS Front.
 
-*Committed on 2024-03-30*
+*Committed on 2024-03-31*
