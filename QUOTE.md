@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Draft from the window. Altbau charm.
+> Lunch break: Currywurst at the Imbiss.
 
-*Committed on 2024-04-12*
+*Committed on 2024-04-13*
