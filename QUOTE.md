@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Left-pad incident flashback.
+> SemVer is a suggestion, not a rule.
 
-*Committed on 2024-04-24*
+*Committed on 2024-04-25*
