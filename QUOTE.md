@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> A SQL query walks into a bar, walks up to two tables and asks... 'Can I join you?'
+> There are 10 types of people: those who understand binary and those who don't.
 
-*Committed on 2024-04-27*
+*Committed on 2024-04-28*
