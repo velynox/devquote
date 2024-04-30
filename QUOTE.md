@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> A programmer's wife tells him: 'Go to the store and buy a loaf of bread. If they have eggs, buy a dozen.' He comes home with 12 loaves of bread.
+> Why do programmers confuse Halloween and Christmas? Because Oct 31 = Dec 25.
 
-*Committed on 2024-04-29*
+*Committed on 2024-04-30*
