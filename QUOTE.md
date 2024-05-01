@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Why do programmers confuse Halloween and Christmas? Because Oct 31 = Dec 25.
+> Debugging: Removing the needles from the haystack.
 
-*Committed on 2024-04-30*
+*Committed on 2024-05-01*
