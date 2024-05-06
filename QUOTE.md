@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Copy-paste is the root of all evil.
+> First, solve the problem. Then, write the code.
 
-*Committed on 2024-05-05*
+*Committed on 2024-05-06*
