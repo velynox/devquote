@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> First, solve the problem. Then, write the code.
+> Keep calm and clear cache.
 
-*Committed on 2024-05-06*
+*Committed on 2024-05-07*
