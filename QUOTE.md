@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The computer was born to solve problems that did not exist before.
+> Hardware eventually fails. Software eventually works.
 
-*Committed on 2024-05-09*
+*Committed on 2024-05-10*
