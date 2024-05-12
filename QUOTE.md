@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> If debugging is the process of removing bugs, then programming must be the process of putting them in.
+> Walking on water and developing software from a specification are easy if both are frozen.
 
-*Committed on 2024-05-11*
+*Committed on 2024-05-12*
