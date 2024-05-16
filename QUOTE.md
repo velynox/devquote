@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Code is like humor. When you have to explain it, it’s bad.
+> Make it work, make it right, make it fast.
 
-*Committed on 2024-05-15*
+*Committed on 2024-05-16*
