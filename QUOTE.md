@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Make it work, make it right, make it fast.
+> Programs must be written for people to read, and only incidentally for machines to execute.
 
-*Committed on 2024-05-16*
+*Committed on 2024-05-17*
