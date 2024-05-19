@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Any fool can write code that a computer can understand. Good programmers write code that humans can understand.
+> Experience is the name everyone gives to their mistakes.
 
-*Committed on 2024-05-18*
+*Committed on 2024-05-19*
