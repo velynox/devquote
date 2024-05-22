@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> A primary cause of complexity is that software vendors uncritically adopt almost any feature that users want.
+> Perfection is achieved not when there is nothing more to add, but rather when there is nothing more to take away.
 
-*Committed on 2024-05-21*
+*Committed on 2024-05-22*
