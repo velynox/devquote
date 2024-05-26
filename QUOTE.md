@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The most disastrous thing that you can ever learn is your first programming language.
+> Programming can be fun, so can cryptography; however they should not be combined.
 
-*Committed on 2024-05-25*
+*Committed on 2024-05-26*
