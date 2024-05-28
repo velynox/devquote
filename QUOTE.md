@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Before software can be reusable it first has to be usable.
+> The best performance improvement is the transition from the non-working state to the working state.
 
-*Committed on 2024-05-27*
+*Committed on 2024-05-28*
