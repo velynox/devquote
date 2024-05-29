@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The best performance improvement is the transition from the non-working state to the working state.
+> Simplicity is the soul of efficiency.
 
-*Committed on 2024-05-28*
+*Committed on 2024-05-29*
