@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Simplicity is the soul of efficiency.
+> Optimization hinders evolution.
 
-*Committed on 2024-05-29*
+*Committed on 2024-05-30*
