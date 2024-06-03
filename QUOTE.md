@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Computers are good at following instructions, but not at reading your mind.
+> A program is like a poem: you cannot write a poem without writing it.
 
-*Committed on 2024-06-02*
+*Committed on 2024-06-03*
