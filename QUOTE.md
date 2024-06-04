@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> A program is like a poem: you cannot write a poem without writing it.
+> Programming languages are like girlfriends: The new one is better because *you* are better.
 
-*Committed on 2024-06-03*
+*Committed on 2024-06-04*
