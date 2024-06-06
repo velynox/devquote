@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Most software today is very much like an Egyptian pyramid with millions of bricks piled on top of each other, with no structural integrity, but just done by brute force and thousands of slaves.
+> Java is the most distressing thing to hit computing since MS-DOS.
 
-*Committed on 2024-06-05*
+*Committed on 2024-06-06*
