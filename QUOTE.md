@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The function of good software is to make the complex appear to be simple.
+> We build our computers the way we build our cities: over time, without a plan, on top of ruins.
 
-*Committed on 2024-06-12*
+*Committed on 2024-06-13*
