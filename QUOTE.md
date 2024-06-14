@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> We build our computers the way we build our cities: over time, without a plan, on top of ruins.
+> Everyone knows that debugging is twice as hard as writing a program in the first place. So if you're as clever as you can be when you write it, how will you ever debug it?
 
-*Committed on 2024-06-13*
+*Committed on 2024-06-14*
