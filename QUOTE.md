@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Everyone knows that debugging is twice as hard as writing a program in the first place. So if you're as clever as you can be when you write it, how will you ever debug it?
+> Writing the first 90 percent of a program takes 90 percent of the time. The remaining ten percent takes the other 90 percent of the time.
 
-*Committed on 2024-06-14*
+*Committed on 2024-06-15*
