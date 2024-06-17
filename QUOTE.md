@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The gap between theory and practice is not as wide in theory as it is in practice.
+> As soon as we started programming, we found to our surprise that it wasn't as easy to get programs right as we had thought.
 
-*Committed on 2024-06-16*
+*Committed on 2024-06-17*
