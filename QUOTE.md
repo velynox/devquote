@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> As soon as we started programming, we found to our surprise that it wasn't as easy to get programs right as we had thought.
+> No matter how slick the demo is in advance, the actual presentation will be a mess.
 
-*Committed on 2024-06-17*
+*Committed on 2024-06-18*
