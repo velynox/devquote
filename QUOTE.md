@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The only way to learn a new programming language is by writing programs in it.
+> Software undergoes beta testing shortly before it’s released. Beta is Latin for “still doesn’t work.”
 
-*Committed on 2024-06-19*
+*Committed on 2024-06-20*
