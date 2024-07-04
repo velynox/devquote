@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> The API documentation is a lie.
+> Works on my machine. Ship the machine.
 
-*Committed on 2024-07-03*
+*Committed on 2024-07-04*
