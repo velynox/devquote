@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Friday deploy is a sin. Absolution not found.
+> Junior dev asked about pointers. I pointed to the door.
 
-*Committed on 2024-07-05*
+*Committed on 2024-07-06*
