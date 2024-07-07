@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Junior dev asked about pointers. I pointed to the door.
+> Server room too hot. Natural evaporation of data.
 
-*Committed on 2024-07-06*
+*Committed on 2024-07-07*
