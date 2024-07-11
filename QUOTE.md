@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> CSS grid layout panic. Back to tables.
+> React prop drilling. Deep bore.
 
-*Committed on 2024-07-10*
+*Committed on 2024-07-11*
