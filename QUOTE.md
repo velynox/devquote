@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Redux boilerplate. Too many pots.
+> Context API slow. Snail mail.
 
-*Committed on 2024-07-12*
+*Committed on 2024-07-13*
