@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> GraphQL N+1. Graph theory failed.
+> Apollo cache update. Moon landing delayed.
 
-*Committed on 2024-07-14*
+*Committed on 2024-07-15*
