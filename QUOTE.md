@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> OAuth refresh token. Expired patience.
+> JWT secret rotated. Confidentiality breached.
 
-*Committed on 2024-07-17*
+*Committed on 2024-07-18*
