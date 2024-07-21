@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Symfony messenger consume. Message lost in transit.
+> RabbitMQ queue stuck. Bunny choked.
 
-*Committed on 2024-07-20*
+*Committed on 2024-07-21*
