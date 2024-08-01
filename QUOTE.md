@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Dusk browser test. Twilight zone.
+> Cypress e2e flaky. Slippery when wet.
 
-*Committed on 2024-07-31*
+*Committed on 2024-08-01*
