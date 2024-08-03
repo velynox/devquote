@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Playwright setup. Drama queen.
+> Selenium driver crash. Road rage.
 
-*Committed on 2024-08-02*
+*Committed on 2024-08-03*
