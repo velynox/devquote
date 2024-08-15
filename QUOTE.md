@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Terraform state lock. Infrastructure jail.
+> Helm chart values. Rough seas.
 
-*Committed on 2024-08-14*
+*Committed on 2024-08-15*
