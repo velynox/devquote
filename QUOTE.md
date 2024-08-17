@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Kubernetes pod evicted. Homeless code.
+> Docker build cache. Layer cake.
 
-*Committed on 2024-08-16*
+*Committed on 2024-08-17*
