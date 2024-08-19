@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Kaniko build. No daemon allowed.
+> Jenkins job pending. Butler on break.
 
-*Committed on 2024-08-18*
+*Committed on 2024-08-19*
