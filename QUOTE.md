@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Teamcity agent offline. City deserted.
+> Bamboo plan. Forest for the trees.
 
-*Committed on 2024-08-20*
+*Committed on 2024-08-21*
