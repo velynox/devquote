@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Jira sprint start. Running in circles.
+> Trello board arch. Card house.
 
-*Committed on 2024-08-22*
+*Committed on 2024-08-23*
