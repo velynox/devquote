@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Trello board arch. Card house.
+> Notion database. Notion of structure.
 
-*Committed on 2024-08-23*
+*Committed on 2024-08-24*
