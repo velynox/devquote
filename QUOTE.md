@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Notion database. Notion of structure.
+> Confluence spaces. Empty void.
 
-*Committed on 2024-08-24*
+*Committed on 2024-08-25*
