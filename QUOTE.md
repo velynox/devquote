@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Webex meeting. Web ex-haustion.
+> Skype for business. Business failure.
 
-*Committed on 2024-08-30*
+*Committed on 2024-08-31*
