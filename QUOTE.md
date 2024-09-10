@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Dongle life. Adapter purgatory.
+> USB-C hub hot. Burning bridges.
 
-*Committed on 2024-09-09*
+*Committed on 2024-09-10*
