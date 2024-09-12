@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> HDMI adapter. Adapter anxiety.
+> Monitor flicker. Seizure warning.
 
-*Committed on 2024-09-11*
+*Committed on 2024-09-12*
