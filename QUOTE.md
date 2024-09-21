@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Virtual background. Fake office.
+> Lighting bad. Shadow puppets.
 
-*Committed on 2024-09-20*
+*Committed on 2024-09-21*
