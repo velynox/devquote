@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Lunch walk. Calorie burn.
+> Home office setup. Couch potato.
 
-*Committed on 2024-09-29*
+*Committed on 2024-09-30*
