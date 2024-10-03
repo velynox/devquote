@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Standing mat. Sole survivor.
+> Wrist rest. Carpal tunnel prevention.
 
-*Committed on 2024-10-02*
+*Committed on 2024-10-03*
