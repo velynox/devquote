@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Red switches. Linear glide.
+> Quiet switches. Silence is golden.
 
-*Committed on 2024-10-08*
+*Committed on 2024-10-09*
