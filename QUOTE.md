@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> CPU cooler. Chill out.
+> Thermal paste. Hot glue.
 
-*Committed on 2024-10-16*
+*Committed on 2024-10-17*
