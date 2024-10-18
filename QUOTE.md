@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Thermal paste. Hot glue.
+> Case fan. Wind tunnel.
 
-*Committed on 2024-10-17*
+*Committed on 2024-10-18*
