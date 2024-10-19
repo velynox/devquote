@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Case fan. Wind tunnel.
+> Power supply. Energy source.
 
-*Committed on 2024-10-18*
+*Committed on 2024-10-19*
