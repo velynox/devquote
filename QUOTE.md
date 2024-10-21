@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Motherboard bios. Mother ship.
+> Overclocking. Speed limit ignored.
 
-*Committed on 2024-10-20*
+*Committed on 2024-10-21*
