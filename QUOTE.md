@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Fps drop. Lag spike.
+> Lag spike. Rubber band.
 
-*Committed on 2024-10-23*
+*Committed on 2024-10-24*
