@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> DDOS attack. Traffic jam.
+> Firewall rule. Burn bridge.
 
-*Committed on 2024-10-28*
+*Committed on 2024-10-29*
