@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Port forwarding. Open door.
+> SSH tunnel. Secret passage.
 
-*Committed on 2024-10-30*
+*Committed on 2024-10-31*
