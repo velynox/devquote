@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Proxy config. Middle man.
+> VPN client. Tunnel bear.
 
-*Committed on 2024-11-01*
+*Committed on 2024-11-02*
