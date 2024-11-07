@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Node script. Knots tied.
+> Bash alias. Shortcut king.
 
-*Committed on 2024-11-06*
+*Committed on 2024-11-07*
