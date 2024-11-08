@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Bash alias. Shortcut king.
+> Zsh plugin. Shell extension.
 
-*Committed on 2024-11-07*
+*Committed on 2024-11-08*
