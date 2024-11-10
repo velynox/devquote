@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Vim config. Editor war.
+> Emacs pinky. Finger workout.
 
-*Committed on 2024-11-09*
+*Committed on 2024-11-10*
