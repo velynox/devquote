@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Emacs pinky. Finger workout.
+> VS code extension. Plugin addict.
 
-*Committed on 2024-11-10*
+*Committed on 2024-11-11*
