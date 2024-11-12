@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> VS code extension. Plugin addict.
+> Sublime text. Editor nostalgia.
 
-*Committed on 2024-11-11*
+*Committed on 2024-11-12*
