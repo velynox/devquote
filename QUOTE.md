@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Sublime text. Editor nostalgia.
+> Notepad++. Windows necessity.
 
-*Committed on 2024-11-12*
+*Committed on 2024-11-13*
