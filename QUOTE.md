@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> IDE theme. Dark side.
+> Font ligature. Pretty code.
 
-*Committed on 2024-11-14*
+*Committed on 2024-11-15*
