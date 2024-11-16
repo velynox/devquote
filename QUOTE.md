@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Font ligature. Pretty code.
+> Line height. Breathing room.
 
-*Committed on 2024-11-15*
+*Committed on 2024-11-16*
