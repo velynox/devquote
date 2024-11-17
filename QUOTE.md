@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Line height. Breathing room.
+> Tab width. Indentation debate.
 
-*Committed on 2024-11-16*
+*Committed on 2024-11-17*
