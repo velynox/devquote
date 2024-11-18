@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Tab width. Indentation debate.
+> Word wrap. Line break.
 
-*Committed on 2024-11-17*
+*Committed on 2024-11-18*
