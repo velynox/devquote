@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Word wrap. Line break.
+> Minimap off. Focus mode.
 
-*Committed on 2024-11-18*
+*Committed on 2024-11-19*
