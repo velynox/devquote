@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Minimap off. Focus mode.
+> Sidebar hidden. Full screen.
 
-*Committed on 2024-11-19*
+*Committed on 2024-11-20*
