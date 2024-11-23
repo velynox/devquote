@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Terminal pane. Command center.
+> Debug console. Error log.
 
-*Committed on 2024-11-22*
+*Committed on 2024-11-23*
