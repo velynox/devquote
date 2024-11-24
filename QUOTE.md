@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Debug console. Error log.
+> Output log. Stdout stream.
 
-*Committed on 2024-11-23*
+*Committed on 2024-11-24*
