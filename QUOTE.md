@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Problems tab. Issue tracker.
+> Git lens. Blame game.
 
-*Committed on 2024-11-25*
+*Committed on 2024-11-26*
