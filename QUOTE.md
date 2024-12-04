@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Test runner. Marathon.
+> Coverage gutter. Green grass.
 
-*Committed on 2024-12-03*
+*Committed on 2024-12-04*
