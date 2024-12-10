@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> MacOS update. Restart required.
+> Linux kernel. Core dump.
 
-*Committed on 2024-12-09*
+*Committed on 2024-12-10*
