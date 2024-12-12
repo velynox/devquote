@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Ubuntu apt. Package get.
+> Debian stable. Rock solid.
 
-*Committed on 2024-12-11*
+*Committed on 2024-12-12*
