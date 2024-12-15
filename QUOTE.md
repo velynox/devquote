@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> RedHat enterprise. Corporate hat.
+> Alpine docker. Lightweight.
 
-*Committed on 2024-12-14*
+*Committed on 2024-12-15*
