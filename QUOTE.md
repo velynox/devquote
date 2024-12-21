@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Journalctl follow. Log tail.
+> Dmesg output. Kernel panic.
 
-*Committed on 2024-12-20*
+*Committed on 2024-12-21*
