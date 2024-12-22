@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Dmesg output. Kernel panic.
+> Top command. Process list.
 
-*Committed on 2024-12-21*
+*Committed on 2024-12-22*
