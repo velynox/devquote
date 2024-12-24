@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Htop nicer. Pretty top.
+> Kill process. Terminate.
 
-*Committed on 2024-12-23*
+*Committed on 2024-12-24*
