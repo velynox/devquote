@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Kill process. Terminate.
+> Pid file. Identity card.
 
-*Committed on 2024-12-24*
+*Committed on 2024-12-25*
