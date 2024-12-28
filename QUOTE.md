@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Inode limit. File count.
+> Disk full. Storage jam.
 
-*Committed on 2024-12-27*
+*Committed on 2024-12-28*
