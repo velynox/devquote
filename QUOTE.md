@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Memory free. RAM available.
+> Swap usage. Disk memory.
 
-*Committed on 2024-12-29*
+*Committed on 2024-12-30*
