@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Uptime check. Duration.
+> Load average. Burden.
 
-*Committed on 2024-12-31*
+*Committed on 2025-01-01*
