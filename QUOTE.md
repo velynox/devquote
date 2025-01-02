@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Load average. Burden.
+> Cpu cores. Brain cells.
 
-*Committed on 2025-01-01*
+*Committed on 2025-01-02*
