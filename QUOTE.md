@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Thread count. Concurrency.
+> Process zombie. Undead code.
 
-*Committed on 2025-01-03*
+*Committed on 2025-01-04*
