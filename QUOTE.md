@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Orphan process. Parentless.
+> Background job. Silent worker.
 
-*Committed on 2025-01-05*
+*Committed on 2025-01-06*
