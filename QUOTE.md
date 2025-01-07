@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Background job. Silent worker.
+> Foreground job. Active worker.
 
-*Committed on 2025-01-06*
+*Committed on 2025-01-07*
