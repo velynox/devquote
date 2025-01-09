@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Signal interrupt. Ctrl-C.
+> Core dump. Memory crash.
 
-*Committed on 2025-01-08*
+*Committed on 2025-01-09*
