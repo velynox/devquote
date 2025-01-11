@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Backtrace. Stack peek.
+> Symbol table. Lookup table.
 
-*Committed on 2025-01-10*
+*Committed on 2025-01-11*
