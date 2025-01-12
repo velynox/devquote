@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Symbol table. Lookup table.
+> Debugger attached. Bug watcher.
 
-*Committed on 2025-01-11*
+*Committed on 2025-01-12*
