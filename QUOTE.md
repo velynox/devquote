@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Watch variable. Spy cam.
+> Step over. Skip detail.
 
-*Committed on 2025-01-14*
+*Committed on 2025-01-15*
