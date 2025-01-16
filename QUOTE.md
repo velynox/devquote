@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Step over. Skip detail.
+> Step into. Deep dive.
 
-*Committed on 2025-01-15*
+*Committed on 2025-01-16*
