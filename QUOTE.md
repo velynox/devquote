@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Step into. Deep dive.
+> Step out. Escape hatch.
 
-*Committed on 2025-01-16*
+*Committed on 2025-01-17*
