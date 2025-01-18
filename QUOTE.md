@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Step out. Escape hatch.
+> Continue run. Resume play.
 
-*Committed on 2025-01-17*
+*Committed on 2025-01-18*
