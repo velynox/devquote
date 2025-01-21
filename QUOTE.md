@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Return code 0. Success.
+> Return code 1. Failure.
 
-*Committed on 2025-01-20*
+*Committed on 2025-01-21*
