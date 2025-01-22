@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Return code 1. Failure.
+> Exception thrown. Error ball.
 
-*Committed on 2025-01-21*
+*Committed on 2025-01-22*
