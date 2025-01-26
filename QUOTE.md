@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Heap corruption. Pile of junk.
+> Buffer overflow. Spillage.
 
-*Committed on 2025-01-25*
+*Committed on 2025-01-26*
