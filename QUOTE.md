@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Buffer overflow. Spillage.
+> Race condition. Tortoise and hare.
 
-*Committed on 2025-01-26*
+*Committed on 2025-01-27*
