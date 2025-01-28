@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Race condition. Tortoise and hare.
+> Deadlock detected. Standoff.
 
-*Committed on 2025-01-27*
+*Committed on 2025-01-28*
