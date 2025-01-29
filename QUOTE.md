@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Deadlock detected. Standoff.
+> Thread safety. Hazard suit.
 
-*Committed on 2025-01-28*
+*Committed on 2025-01-29*
