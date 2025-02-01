@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Semaphore wait. Flag down.
+> Condition variable. Wait signal.
 
-*Committed on 2025-01-31*
+*Committed on 2025-02-01*
