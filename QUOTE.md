@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Memory barrier. Fence gate.
+> Cache coherence. Agreement.
 
-*Committed on 2025-02-03*
+*Committed on 2025-02-04*
