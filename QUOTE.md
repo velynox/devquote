@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> False sharing. Resource steal.
+> Branch prediction. Guesswork.
 
-*Committed on 2025-02-05*
+*Committed on 2025-02-06*
