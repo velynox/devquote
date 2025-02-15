@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Off by one. Fencepost.
+> Fence post. Boundary error.
 
-*Committed on 2025-02-14*
+*Committed on 2025-02-15*
