@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Tail call. End recursion.
+> Base case. Stop condition.
 
-*Committed on 2025-02-18*
+*Committed on 2025-02-19*
