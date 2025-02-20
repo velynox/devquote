@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Base case. Stop condition.
+> Induction step. Recursive leap.
 
-*Committed on 2025-02-19*
+*Committed on 2025-02-20*
