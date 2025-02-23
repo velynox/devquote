@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Big O notation. Order of magnitude.
+> Space complexity. Memory usage.
 
-*Committed on 2025-02-22*
+*Committed on 2025-02-23*
