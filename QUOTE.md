@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Space complexity. Memory usage.
+> Time complexity. CPU usage.
 
-*Committed on 2025-02-23*
+*Committed on 2025-02-24*
