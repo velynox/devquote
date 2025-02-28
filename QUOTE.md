@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Linked list. Chain gang.
+> Hash map. Key value pair.
 
-*Committed on 2025-02-27*
+*Committed on 2025-02-28*
