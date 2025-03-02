@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Tree set. Hierarchical set.
+> Binary search. Divide conquer.
 
-*Committed on 2025-03-01*
+*Committed on 2025-03-02*
