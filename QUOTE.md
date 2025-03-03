@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Binary search. Divide conquer.
+> Quick sort. Pivot sort.
 
-*Committed on 2025-03-02*
+*Committed on 2025-03-03*
