@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> DFS maze. Deep search.
+> Dijkstra map. Weighted path.
 
-*Committed on 2025-03-07*
+*Committed on 2025-03-08*
