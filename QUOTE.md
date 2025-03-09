@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Dijkstra map. Weighted path.
+> A* search. Heuristic path.
 
-*Committed on 2025-03-08*
+*Committed on 2025-03-09*
