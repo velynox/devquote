@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Greedy choice. Local best.
+> Divide conquer. Split solve.
 
-*Committed on 2025-03-12*
+*Committed on 2025-03-13*
