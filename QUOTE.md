@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Divide conquer. Split solve.
+> Backtracking. Trial error.
 
-*Committed on 2025-03-13*
+*Committed on 2025-03-14*
