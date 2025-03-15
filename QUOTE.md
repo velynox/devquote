@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Backtracking. Trial error.
+> Branch bound. Optimization.
 
-*Committed on 2025-03-14*
+*Committed on 2025-03-15*
