@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Neural net. Brain mimic.
+> Machine learning. Data training.
 
-*Committed on 2025-03-17*
+*Committed on 2025-03-18*
