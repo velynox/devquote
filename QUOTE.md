@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Deep learning. Layer cake.
+> Model training. Brain washing.
 
-*Committed on 2025-03-19*
+*Committed on 2025-03-20*
