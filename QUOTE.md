@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Feature eng. Data crafting.
+> Hyperparameter. Tuning knob.
 
-*Committed on 2025-03-22*
+*Committed on 2025-03-23*
