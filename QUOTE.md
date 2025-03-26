@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Test accuracy. Score card.
+> Overfitting model. Memorized.
 
-*Committed on 2025-03-25*
+*Committed on 2025-03-26*
