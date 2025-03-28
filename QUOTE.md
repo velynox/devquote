@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Underfitting model. Clueless.
+> Regularization. Constraint.
 
-*Committed on 2025-03-27*
+*Committed on 2025-03-28*
