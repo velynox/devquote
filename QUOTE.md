@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Regularization. Constraint.
+> Dropout layer. Neuron ignore.
 
-*Committed on 2025-03-28*
+*Committed on 2025-03-29*
