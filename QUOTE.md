@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Dropout layer. Neuron ignore.
+> Batch norm. Normalization.
 
-*Committed on 2025-03-29*
+*Committed on 2025-03-30*
