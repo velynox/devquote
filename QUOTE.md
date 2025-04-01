@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Activation func. Neuron fire.
+> Loss function. Error measure.
 
-*Committed on 2025-03-31*
+*Committed on 2025-04-01*
