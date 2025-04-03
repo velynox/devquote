@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Optimizer adam. Gradient descent.
+> Gradient descent. Hill climb.
 
-*Committed on 2025-04-02*
+*Committed on 2025-04-03*
