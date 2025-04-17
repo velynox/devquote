@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> LightGBM fast. Light gradient.
+> CatBoost cat. Categorical boost.
 
-*Committed on 2025-04-16*
+*Committed on 2025-04-17*
