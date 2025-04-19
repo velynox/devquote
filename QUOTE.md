@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Spark job. Big data.
+> Hadoop cluster. Elephant herd.
 
-*Committed on 2025-04-18*
+*Committed on 2025-04-19*
