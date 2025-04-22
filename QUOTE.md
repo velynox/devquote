@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Hive query. SQL for Hadoop.
+> Pig script. Scripting Hadoop.
 
-*Committed on 2025-04-21*
+*Committed on 2025-04-22*
