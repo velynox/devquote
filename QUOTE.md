@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Flink window. Stream process.
+> Storm bolt. Realtime.
 
-*Committed on 2025-04-24*
+*Committed on 2025-04-25*
