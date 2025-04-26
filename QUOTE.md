@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Storm bolt. Realtime.
+> Cassandra row. Wide column.
 
-*Committed on 2025-04-25*
+*Committed on 2025-04-26*
