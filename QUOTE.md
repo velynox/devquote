@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Cassandra row. Wide column.
+> HBase cell. Bigtable.
 
-*Committed on 2025-04-26*
+*Committed on 2025-04-27*
