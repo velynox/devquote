@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> HBase cell. Bigtable.
+> Mango doc. Mongo doc.
 
-*Committed on 2025-04-27*
+*Committed on 2025-04-28*
