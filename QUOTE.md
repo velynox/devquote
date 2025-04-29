@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Mango doc. Mongo doc.
+> Redis key. In-memory.
 
-*Committed on 2025-04-28*
+*Committed on 2025-04-29*
