@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Neo4j node. Graph db.
+> Elastic index. Search engine.
 
-*Committed on 2025-04-30*
+*Committed on 2025-05-01*
