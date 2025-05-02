@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Elastic index. Search engine.
+> Solr search. Lucene server.
 
-*Committed on 2025-05-01*
+*Committed on 2025-05-02*
