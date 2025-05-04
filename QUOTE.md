@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Lucene token. Search core.
+> Kibana dash. Visualize.
 
-*Committed on 2025-05-03*
+*Committed on 2025-05-04*
