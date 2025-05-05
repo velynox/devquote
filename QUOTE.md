@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Kibana dash. Visualize.
+> Grafana panel. Monitor.
 
-*Committed on 2025-05-04*
+*Committed on 2025-05-05*
