@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Alertmanager. Alert hub.
+> Zipkin trace. Distributed trace.
 
-*Committed on 2025-05-07*
+*Committed on 2025-05-08*
