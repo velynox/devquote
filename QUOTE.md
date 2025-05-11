@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> OpenTelemetry. Observability.
+> Service mesh. Microservice net.
 
-*Committed on 2025-05-10*
+*Committed on 2025-05-11*
