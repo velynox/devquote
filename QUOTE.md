@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Istio proxy. Sidecar.
+> Envoy filter. L7 proxy.
 
-*Committed on 2025-05-12*
+*Committed on 2025-05-13*
