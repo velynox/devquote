@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Envoy filter. L7 proxy.
+> Consul service. Service disc.
 
-*Committed on 2025-05-13*
+*Committed on 2025-05-14*
