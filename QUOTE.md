@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Packer image. Image build.
+> Terraform state. Infra state.
 
-*Committed on 2025-05-17*
+*Committed on 2025-05-18*
