@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Ansible play. Config mgmt.
+> Chef recipe. Infra code.
 
-*Committed on 2025-05-19*
+*Committed on 2025-05-20*
