@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> NixOS config. Functional os.
+> Guix system. Scheme os.
 
-*Committed on 2025-05-24*
+*Committed on 2025-05-25*
