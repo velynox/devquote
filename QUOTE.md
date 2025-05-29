@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> ArgoCD sync. K8s deploy.
+> FluxCD watch. Gitops op.
 
-*Committed on 2025-05-28*
+*Committed on 2025-05-29*
