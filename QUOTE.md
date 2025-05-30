@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> FluxCD watch. Gitops op.
+> Jenkins X. K8s jenkins.
 
-*Committed on 2025-05-29*
+*Committed on 2025-05-30*
