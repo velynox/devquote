@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> CircleCI. CI circle.
+> CodeBuild. AWS CI.
 
-*Committed on 2025-06-03*
+*Committed on 2025-06-04*
