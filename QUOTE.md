@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> CodeBuild. AWS CI.
+> CodePipeline. AWS pipe.
 
-*Committed on 2025-06-04*
+*Committed on 2025-06-05*
