@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> GoCD. Flow CI.
+> Concourse. Pipeline CI.
 
-*Committed on 2025-06-07*
+*Committed on 2025-06-08*
