@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Semaphore. CI box.
+> AppVeyor. Windows CI.
 
-*Committed on 2025-06-10*
+*Committed on 2025-06-11*
