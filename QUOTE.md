@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Bitrise. Mobile CI.
+> Fastlane. Mobile deploy.
 
-*Committed on 2025-06-12*
+*Committed on 2025-06-13*
