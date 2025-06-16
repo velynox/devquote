@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Maven pom. Java dep.
+> Ant xml. Java build.
 
-*Committed on 2025-06-15*
+*Committed on 2025-06-16*
