@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Makefile. Build system.
+> CMake list. C build.
 
-*Committed on 2025-06-17*
+*Committed on 2025-06-18*
