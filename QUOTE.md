@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Buck build. Facebook build.
+> Pants build. Twitter build.
 
-*Committed on 2025-06-20*
+*Committed on 2025-06-21*
