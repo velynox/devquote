@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Scons build. Python build.
+> Ninja build. Small build.
 
-*Committed on 2025-06-22*
+*Committed on 2025-06-23*
