@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Gyp file. Node build.
+> Gn file. Chrome build.
 
-*Committed on 2025-06-24*
+*Committed on 2025-06-25*
