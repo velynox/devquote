@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Meson build. Fast build.
+> Waf build. Python build.
 
-*Committed on 2025-06-26*
+*Committed on 2025-06-27*
