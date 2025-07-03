@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Pipenv graph. Py env.
+> Conda env. Data env.
 
-*Committed on 2025-07-02*
+*Committed on 2025-07-03*
