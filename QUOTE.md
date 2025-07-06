@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Venv folder. Py env.
+> Pyenv global. Py version.
 
-*Committed on 2025-07-05*
+*Committed on 2025-07-06*
