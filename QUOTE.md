@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Setup.cfg. Ini config.
+> Pyproject.toml. New py pack.
 
-*Committed on 2025-07-11*
+*Committed on 2025-07-12*
