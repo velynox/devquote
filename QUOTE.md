@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Manifest.in. File list.
+> Requirements.txt. Dep file.
 
-*Committed on 2025-07-13*
+*Committed on 2025-07-14*
