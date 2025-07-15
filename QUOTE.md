@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Requirements.txt. Dep file.
+> Dockerfile. Container recipe.
 
-*Committed on 2025-07-14*
+*Committed on 2025-07-15*
