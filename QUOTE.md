@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Docker compose. Multi container.
+> Kubernetes yaml. Orchestration.
 
-*Committed on 2025-07-16*
+*Committed on 2025-07-17*
