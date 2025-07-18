@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Kubernetes yaml. Orchestration.
+> Helm chart. K8s package.
 
-*Committed on 2025-07-17*
+*Committed on 2025-07-18*
