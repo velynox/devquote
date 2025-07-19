@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Helm chart. K8s package.
+> Kustomize. K8s config.
 
-*Committed on 2025-07-18*
+*Committed on 2025-07-19*
