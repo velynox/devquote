@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Kustomize. K8s config.
+> Jsonnet file. Json templating.
 
-*Committed on 2025-07-19*
+*Committed on 2025-07-20*
