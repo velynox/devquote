@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Jsonnet file. Json templating.
+> Dhall config. Config lang.
 
-*Committed on 2025-07-20*
+*Committed on 2025-07-21*
