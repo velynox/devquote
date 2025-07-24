@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Pkl file. Apple config.
+> Starlark. Bazel lang.
 
-*Committed on 2025-07-23*
+*Committed on 2025-07-24*
