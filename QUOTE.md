@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Starlark. Bazel lang.
+> Bazel config. Build config.
 
-*Committed on 2025-07-24*
+*Committed on 2025-07-25*
