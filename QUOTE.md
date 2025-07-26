@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Bazel config. Build config.
+> Buck config. FB build.
 
-*Committed on 2025-07-25*
+*Committed on 2025-07-26*
