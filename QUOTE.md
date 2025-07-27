@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Buck config. FB build.
+> Pants config. Twitter build.
 
-*Committed on 2025-07-26*
+*Committed on 2025-07-27*
