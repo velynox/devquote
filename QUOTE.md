@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Cursor editor. AI IDE.
+> Neovim config. Lua config.
 
-*Committed on 2025-08-04*
+*Committed on 2025-08-05*
