@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Vimrc file. Vim config.
+> Emacs org. Org mode.
 
-*Committed on 2025-08-07*
+*Committed on 2025-08-08*
