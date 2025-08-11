@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Markdown doc. Documentation.
+> AsciiDoc. Doc format.
 
-*Committed on 2025-08-10*
+*Committed on 2025-08-11*
