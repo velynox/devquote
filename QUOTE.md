@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> AsciiDoc. Doc format.
+> ReSTructured. Python doc.
 
-*Committed on 2025-08-11*
+*Committed on 2025-08-12*
