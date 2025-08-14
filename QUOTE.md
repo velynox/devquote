@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Latex file. Typesetting.
+> BibTex ref. References.
 
-*Committed on 2025-08-13*
+*Committed on 2025-08-14*
