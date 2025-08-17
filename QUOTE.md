@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Sphinx doc. Python doc.
+> MkDocs site. Static site.
 
-*Committed on 2025-08-16*
+*Committed on 2025-08-17*
