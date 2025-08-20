@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Jekyll post. Ruby static.
+> Hexo blog. Node static.
 
-*Committed on 2025-08-19*
+*Committed on 2025-08-20*
