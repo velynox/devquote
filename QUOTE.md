@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Hexo blog. Node static.
+> NextJS site. React SSR.
 
-*Committed on 2025-08-20*
+*Committed on 2025-08-21*
