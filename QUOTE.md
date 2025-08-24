@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Gatsby site. React static.
+> React Native. Mobile app.
 
-*Committed on 2025-08-23*
+*Committed on 2025-08-24*
