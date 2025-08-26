@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Flutter app. Dart mobile.
+> Dart code. Flutter lang.
 
-*Committed on 2025-08-25*
+*Committed on 2025-08-26*
