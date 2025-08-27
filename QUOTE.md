@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Dart code. Flutter lang.
+> Kotlin jvm. Android lang.
 
-*Committed on 2025-08-26*
+*Committed on 2025-08-27*
