@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Kotlin jvm. Android lang.
+> Java 21. LTS version.
 
-*Committed on 2025-08-27*
+*Committed on 2025-08-28*
