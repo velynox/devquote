@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Java 21. LTS version.
+> C# dotnet. Microsoft lang.
 
-*Committed on 2025-08-28*
+*Committed on 2025-08-29*
