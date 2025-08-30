@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> C# dotnet. Microsoft lang.
+> F# func. Dotnet func.
 
-*Committed on 2025-08-29*
+*Committed on 2025-08-30*
