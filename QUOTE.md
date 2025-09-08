@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Scala func. JVM func.
+> Erlang proc. Beam vm.
 
-*Committed on 2025-09-07*
+*Committed on 2025-09-08*
