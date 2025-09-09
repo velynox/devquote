@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Erlang proc. Beam vm.
+> Elixir mix. Elixir build.
 
-*Committed on 2025-09-08*
+*Committed on 2025-09-09*
