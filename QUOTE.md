@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Elixir mix. Elixir build.
+> Clojure repl. Lisp repl.
 
-*Committed on 2025-09-09*
+*Committed on 2025-09-10*
