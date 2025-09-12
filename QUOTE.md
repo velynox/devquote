@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> R stats. Data analysis.
+> Julia sci. Scientific lang.
 
-*Committed on 2025-09-11*
+*Committed on 2025-09-12*
