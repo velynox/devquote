@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Julia sci. Scientific lang.
+> Matlab mat. Math tool.
 
-*Committed on 2025-09-12*
+*Committed on 2025-09-13*
