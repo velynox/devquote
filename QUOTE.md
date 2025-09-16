@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Fortran num. Number crunch.
+> Cobol leg. Legacy bank.
 
-*Committed on 2025-09-15*
+*Committed on 2025-09-16*
