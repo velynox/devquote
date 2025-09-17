@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Cobol leg. Legacy bank.
+> Ada safe. Safety crit.
 
-*Committed on 2025-09-16*
+*Committed on 2025-09-17*
