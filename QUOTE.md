@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Zig fast. C alt.
+> Nim pyth. Python alt.
 
-*Committed on 2025-09-19*
+*Committed on 2025-09-20*
