@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Crystal ruby. Ruby alt.
+> D lang sys. System lang.
 
-*Committed on 2025-09-21*
+*Committed on 2025-09-22*
