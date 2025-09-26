@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Idris type. Dep types.
+> Agda proof. Proof assist.
 
-*Committed on 2025-09-25*
+*Committed on 2025-09-26*
