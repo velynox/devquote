@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Lean math. Math lib.
+> Verilog hw. Hardware desc.
 
-*Committed on 2025-09-28*
+*Committed on 2025-09-29*
