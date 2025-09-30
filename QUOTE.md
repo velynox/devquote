@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Verilog hw. Hardware desc.
+> Vhdl logic. Hardware desc.
 
-*Committed on 2025-09-29*
+*Committed on 2025-09-30*
