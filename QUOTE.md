@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> SystemC. Hardware model.
+> Chisel hw. Scala hw.
 
-*Committed on 2025-10-01*
+*Committed on 2025-10-02*
