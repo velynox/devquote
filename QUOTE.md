@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Rust embedded. Embedded Rust.
+> C embedded. Embedded C.
 
-*Committed on 2025-10-03*
+*Committed on 2025-10-04*
