@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> ESP32 wifi. Microcontrol.
+> MicroPython. Python MCU.
 
-*Committed on 2025-10-07*
+*Committed on 2025-10-08*
