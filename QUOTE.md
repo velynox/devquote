@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> OpenOCD. Debug tool.
+> JTAG debug. Hardware debug.
 
-*Committed on 2025-10-11*
+*Committed on 2025-10-12*
