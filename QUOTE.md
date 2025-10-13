@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> JTAG debug. Hardware debug.
+> SWD interface. Serial debug.
 
-*Committed on 2025-10-12*
+*Committed on 2025-10-13*
