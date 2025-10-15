@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> ST-Link. ST debug.
+> J-Link. Segger debug.
 
-*Committed on 2025-10-14*
+*Committed on 2025-10-15*
