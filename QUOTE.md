@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Docker arm. Arm container.
+> Cross compile. Multi arch.
 
-*Committed on 2025-10-18*
+*Committed on 2025-10-19*
