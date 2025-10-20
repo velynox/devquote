@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Cross compile. Multi arch.
+> Musl lib. Static lib.
 
-*Committed on 2025-10-19*
+*Committed on 2025-10-20*
