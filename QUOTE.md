@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Musl lib. Static lib.
+> Glibc ver. Linux lib.
 
-*Committed on 2025-10-20*
+*Committed on 2025-10-21*
