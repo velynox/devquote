@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Guide book. Tutorial.
+> Tutorial vid. How to.
 
-*Committed on 2025-10-25*
+*Committed on 2025-10-26*
