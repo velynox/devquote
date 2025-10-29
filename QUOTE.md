@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Cert exam. Certification.
+> Interview prep. Job hunt.
 
-*Committed on 2025-10-28*
+*Committed on 2025-10-29*
