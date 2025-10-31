@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Resume update. CV polish.
+> LinkedIn post. Professional net.
 
-*Committed on 2025-10-30*
+*Committed on 2025-10-31*
