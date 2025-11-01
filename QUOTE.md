@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> LinkedIn post. Professional net.
+> Tweet thread. Micro blog.
 
-*Committed on 2025-10-31*
+*Committed on 2025-11-01*
