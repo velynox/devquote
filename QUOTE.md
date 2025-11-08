@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Podcast ep. Audio learn.
+> YT video. Video learn.
 
-*Committed on 2025-11-07*
+*Committed on 2025-11-08*
