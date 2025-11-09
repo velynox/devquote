@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> YT video. Video learn.
+> Twitch stream. Live code.
 
-*Committed on 2025-11-08*
+*Committed on 2025-11-09*
