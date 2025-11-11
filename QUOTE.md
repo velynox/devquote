@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Discord chat. Community.
+> Slack comm. Team chat.
 
-*Committed on 2025-11-10*
+*Committed on 2025-11-11*
