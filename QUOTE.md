@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Slack comm. Team chat.
+> Reddit thread. Discussion.
 
-*Committed on 2025-11-11*
+*Committed on 2025-11-12*
