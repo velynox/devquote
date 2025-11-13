@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Reddit thread. Discussion.
+> HN comment. Hacker News.
 
-*Committed on 2025-11-12*
+*Committed on 2025-11-13*
