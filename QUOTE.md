@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Mailing list. Email group.
+> Issue filed. Bug report.
 
-*Committed on 2025-11-16*
+*Committed on 2025-11-17*
