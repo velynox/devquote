@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Cherry pick. Select commit.
+> Revert commit. Undo commit.
 
-*Committed on 2025-12-03*
+*Committed on 2025-12-04*
