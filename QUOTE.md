@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Reset hard. Git reset.
+> Clean fd. Git clean.
 
-*Committed on 2025-12-05*
+*Committed on 2025-12-06*
