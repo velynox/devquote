@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Status check. Git status.
+> Diff view. Git diff.
 
-*Committed on 2025-12-07*
+*Committed on 2025-12-08*
