@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Diff view. Git diff.
+> Log graph. Git log.
 
-*Committed on 2025-12-08*
+*Committed on 2025-12-09*
