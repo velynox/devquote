@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Ignore gen. Gitignore.
+> Attribute set. Gitattributes.
 
-*Committed on 2025-12-16*
+*Committed on 2025-12-17*
