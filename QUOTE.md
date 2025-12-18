@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Attribute set. Gitattributes.
+> Hook pre. Git hook.
 
-*Committed on 2025-12-17*
+*Committed on 2025-12-18*
