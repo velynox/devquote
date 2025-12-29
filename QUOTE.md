@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Stylelint. CSS lint.
+> PhpCsFixer. PHP fixer.
 
-*Committed on 2025-12-28*
+*Committed on 2025-12-29*
