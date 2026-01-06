@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Bandit sec. Py sec.
+> SemGrep. Static analysis.
 
-*Committed on 2026-01-05*
+*Committed on 2026-01-06*
