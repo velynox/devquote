@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> SemGrep. Static analysis.
+> SonarQube. Code quality.
 
-*Committed on 2026-01-06*
+*Committed on 2026-01-07*
