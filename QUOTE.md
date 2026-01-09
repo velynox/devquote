@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> CodeClimate. Quality check.
+> Codacy. Code review.
 
-*Committed on 2026-01-08*
+*Committed on 2026-01-09*
