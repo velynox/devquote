@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Codacy. Code review.
+> Coveralls. Coverage.
 
-*Committed on 2026-01-09*
+*Committed on 2026-01-10*
