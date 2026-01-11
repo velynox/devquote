@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Coveralls. Coverage.
+> Codecov. Coverage.
 
-*Committed on 2026-01-10*
+*Committed on 2026-01-11*
