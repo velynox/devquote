@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Dependency bot. Dep update.
+> Renovate bot. Dep update.
 
-*Committed on 2026-01-12*
+*Committed on 2026-01-13*
