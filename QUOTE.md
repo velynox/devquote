@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Composer audit. PHP sec.
+> Bundler audit. Ruby sec.
 
-*Committed on 2026-01-19*
+*Committed on 2026-01-20*
