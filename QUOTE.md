@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Bundler audit. Ruby sec.
+> Go mod vuln. Go sec.
 
-*Committed on 2026-01-20*
+*Committed on 2026-01-21*
