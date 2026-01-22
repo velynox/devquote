@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Go mod vuln. Go sec.
+> Cargo audit. Rust sec.
 
-*Committed on 2026-01-21*
+*Committed on 2026-01-22*
