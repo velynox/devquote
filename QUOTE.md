@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Gradle ver. Java check.
+> Sbt dep. Scala dep.
 
-*Committed on 2026-01-24*
+*Committed on 2026-01-25*
