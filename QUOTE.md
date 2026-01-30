@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Nixpkgs ver. Nix pkgs.
+> Spacemacs lay. Emacs conf.
 
-*Committed on 2026-01-29*
+*Committed on 2026-01-30*
