@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Doom config. Emacs conf.
+> Vanilla config. Bare bones.
 
-*Committed on 2026-01-31*
+*Committed on 2026-02-01*
