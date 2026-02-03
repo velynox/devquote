@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Terminal mul. Tmux.
+> Tmux conf. Terminal conf.
 
-*Committed on 2026-02-02*
+*Committed on 2026-02-03*
