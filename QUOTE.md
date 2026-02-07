@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> OhMyPosh. Prompt engine.
+> Powerline. Status bar.
 
-*Committed on 2026-02-06*
+*Committed on 2026-02-07*
