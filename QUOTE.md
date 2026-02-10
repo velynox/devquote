@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Scrum master. Scrum lead.
+> Product owner. Stakeholder.
 
-*Committed on 2026-02-09*
+*Committed on 2026-02-10*
