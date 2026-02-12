@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Backlog refine. Grooming.
+> Sprint plan. Planning.
 
-*Committed on 2026-02-11*
+*Committed on 2026-02-12*
