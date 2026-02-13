@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Sprint plan. Planning.
+> Daily stand. Standup.
 
-*Committed on 2026-02-12*
+*Committed on 2026-02-13*
