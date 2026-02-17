@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Story point. Estimation.
+> Velocity chart. Speed.
 
-*Committed on 2026-02-16*
+*Committed on 2026-02-17*
