@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Velocity chart. Speed.
+> Burn down. Progress.
 
-*Committed on 2026-02-17*
+*Committed on 2026-02-18*
