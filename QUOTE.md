@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Blocked item. Impediment.
+> Risk log. Risk register.
 
-*Committed on 2026-02-22*
+*Committed on 2026-02-23*
