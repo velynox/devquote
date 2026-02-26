@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Decision log. Record.
+> Meeting note. Minutes.
 
-*Committed on 2026-02-25*
+*Committed on 2026-02-26*
