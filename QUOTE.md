@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Demo prep. Rehearsal.
+> Env setup. Config.
 
-*Committed on 2026-03-02*
+*Committed on 2026-03-03*
