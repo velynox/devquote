@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Offsite mtg. Retreat.
+> Conf talk. Presentation.
 
-*Committed on 2026-03-15*
+*Committed on 2026-03-16*
