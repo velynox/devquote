@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Hackathon. Coding event.
+> Side proj. Pet project.
 
-*Committed on 2026-03-17*
+*Committed on 2026-03-18*
