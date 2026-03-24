@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Grow team. Hiring.
+> Hire dev. Recruiting.
 
-*Committed on 2026-03-23*
+*Committed on 2026-03-24*
