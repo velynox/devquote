@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Hire dev. Recruiting.
+> Review CV. Screening.
 
-*Committed on 2026-03-24*
+*Committed on 2026-03-25*
