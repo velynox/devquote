@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Review CV. Screening.
+> Phone screen. Interview.
 
-*Committed on 2026-03-25*
+*Committed on 2026-03-26*
