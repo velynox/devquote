@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Phone screen. Interview.
+> Code test. Challenge.
 
-*Committed on 2026-03-26*
+*Committed on 2026-03-27*
