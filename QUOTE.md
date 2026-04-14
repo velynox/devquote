@@ -1,5 +1,5 @@
 # Developer Quote of the Day
 
-> Wfh day. Remote.
+> Office day. Commute.
 
-*Committed on 2026-04-13*
+*Committed on 2026-04-14*
